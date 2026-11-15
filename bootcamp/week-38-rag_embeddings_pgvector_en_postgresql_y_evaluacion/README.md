@@ -174,4 +174,4 @@ En los ejercicios, cada paso descomentado da la salida que muestra su README.
 
 | Anterior | Actual | Siguiente |
 | -------- | ------ | --------- |
-| [Semana 37](../week-37-llms_por_api_prompting_salida_estructurada_y_tool_use/README.md) | **Semana 38** | Semana 39 (próximamente) |
+| [Semana 37](../week-37-llms_por_api_prompting_salida_estructurada_y_tool_use/README.md) | **Semana 38** | [Semana 39](../week-39-agentes_y_mcp_en_python/README.md) |

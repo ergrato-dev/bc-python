@@ -1,0 +1,249 @@
+{
+ "0a973b4a75066026d6b4346c4f7805c5baf1a665cf0ed4b1156dcba16e4399fe": [
+  200,
+  {
+   "content": [
+    {
+     "text": "Revisa primero la fuente de alimentación del analizador: si está dañada, las lecturas negativas vienen de ahí.",
+     "type": "text"
+    }
+   ],
+   "id": "msg_ejemplo_005",
+   "model": "claude-sonnet-5-5",
+   "role": "assistant",
+   "stop_reason": "end_turn",
+   "stop_sequence": null,
+   "type": "message",
+   "usage": {
+    "input_tokens": 103,
+    "output_tokens": 29
+   }
+  }
+ ],
+ "5a84c3087e174398146ca8e6a65086ab4f802c8d47889f651d203164eb54e2aa": [
+  200,
+  {
+   "content": [
+    {
+     "text": "El analizador de ozono de Norte sigue apagado desde el 14 de octubre y no queda ninguna fuente de alimentación en el almacén. Hay que esperar a la pedida: el PM10 de Norte sigue en servicio.",
+     "type": "text"
+    }
+   ],
+   "id": "msg_ejemplo_013",
+   "model": "claude-sonnet-5-5",
+   "role": "assistant",
+   "stop_reason": "end_turn",
+   "stop_sequence": null,
+   "type": "message",
+   "usage": {
+    "input_tokens": 812,
+    "output_tokens": 62
+   }
+  }
+ ],
+ "739bc073e0a596d436dff35b37bea9056fee94dba41bfba36e230c1d4f054bf8": [
+  200,
+  {
+   "content": [
+    {
+     "text": "No hay riesgo para las personas: basta con no abrir el analizador con la corriente conectada.",
+     "type": "text"
+    }
+   ],
+   "id": "msg_ejemplo_006",
+   "model": "claude-sonnet-5-5",
+   "role": "assistant",
+   "stop_reason": "end_turn",
+   "stop_sequence": null,
+   "type": "message",
+   "usage": {
+    "input_tokens": 112,
+    "output_tokens": 24
+   }
+  }
+ ],
+ "7845334c5bf0219cc1551cbcb8b4257ce98db4d8b4199d408f797e800569b752": [
+  200,
+  {
+   "content": [
+    {
+     "text": "{\"estacion\": \"Norte\", \"equipo\": \"analizador de ozono\", \"causa\": \"corte de energía\", \"estado\": \"lecturas negativas, fuente de alimentación pedida\"}",
+     "type": "text"
+    }
+   ],
+   "id": "msg_ejemplo_002",
+   "model": "claude-sonnet-5-5",
+   "role": "assistant",
+   "stop_reason": "end_turn",
+   "stop_sequence": null,
+   "type": "message",
+   "usage": {
+    "input_tokens": 121,
+    "output_tokens": 47
+   }
+  }
+ ],
+ "a187fd43f5c725d0a7084a4c034a78ac8eac67ef5f0440a923511244a378893f": [
+  200,
+  {
+   "content": [
+    {
+     "text": "averia",
+     "type": "text"
+    }
+   ],
+   "id": "msg_ejemplo_004",
+   "model": "claude-sonnet-5-5",
+   "role": "assistant",
+   "stop_reason": "end_turn",
+   "stop_sequence": null,
+   "type": "message",
+   "usage": {
+    "input_tokens": 118,
+    "output_tokens": 3
+   }
+  }
+ ],
+ "b6fa8ec2f6bc0e7ef4e0fa75f14256d4b1db757d945951c1ac1758c52a54466f": [
+  200,
+  {
+   "content": [
+    {
+     "text": "Las lecturas de ozono desde el 14 de octubre, porque son negativas.",
+     "type": "text"
+    }
+   ],
+   "id": "msg_ejemplo_007",
+   "model": "claude-sonnet-5-5",
+   "role": "assistant",
+   "stop_reason": "end_turn",
+   "stop_sequence": null,
+   "type": "message",
+   "usage": {
+    "input_tokens": 111,
+    "output_tokens": 19
+   }
+  }
+ ],
+ "d4941e12184842aa501638697adb5755a4acc4369db2b9b2f4a602cc0b54057f": [
+  200,
+  {
+   "content": [
+    {
+     "text": "Ahora, si hay fuentes en el almacén.",
+     "type": "text"
+    },
+    {
+     "id": "toolu_ejemplo_011",
+     "input": {
+      "pieza": "fuente de alimentación"
+     },
+     "name": "almacen",
+     "type": "tool_use"
+    }
+   ],
+   "id": "msg_ejemplo_012",
+   "model": "claude-sonnet-5-5",
+   "role": "assistant",
+   "stop_reason": "tool_use",
+   "stop_sequence": null,
+   "type": "message",
+   "usage": {
+    "input_tokens": 721,
+    "output_tokens": 68
+   }
+  }
+ ],
+ "e1399a61d45310e713a5a89f5f0c7ad23282ae52befcc4da9580932882ad7e4e": [
+  200,
+  {
+   "content": [
+    {
+     "text": "Miro primero el estado de la estación Norte.",
+     "type": "text"
+    },
+    {
+     "id": "toolu_ejemplo_009",
+     "input": {
+      "estacion": "Norte"
+     },
+     "name": "estado_estacion",
+     "type": "tool_use"
+    }
+   ],
+   "id": "msg_ejemplo_010",
+   "model": "claude-sonnet-5-5",
+   "role": "assistant",
+   "stop_reason": "tool_use",
+   "stop_sequence": null,
+   "type": "message",
+   "usage": {
+    "input_tokens": 612,
+    "output_tokens": 71
+   }
+  }
+ ],
+ "f024585b0e71eb762090dadb0ac75124ab0c149a26c611c1140152cde8c34d7e": [
+  200,
+  {
+   "content": [
+    {
+     "text": "El analizador de ozono de la estación Norte está fuera de servicio desde el 14 de octubre por un corte de energía. Da lecturas negativas: no uséis sus datos hasta que llegue la fuente de alimentación nueva.",
+     "type": "text"
+    }
+   ],
+   "id": "msg_ejemplo_001",
+   "model": "claude-sonnet-5-5",
+   "role": "assistant",
+   "stop_reason": "end_turn",
+   "stop_sequence": null,
+   "type": "message",
+   "usage": {
+    "input_tokens": 112,
+    "output_tokens": 58
+   }
+  }
+ ],
+ "f3f8459bfb80d2c878273cf599d550e663bedd4e6b61220a92ed5391739a8ab3": [
+  200,
+  {
+   "content": [
+    {
+     "text": "Una fuente de alimentación para el analizador de ozono.",
+     "type": "text"
+    }
+   ],
+   "id": "msg_ejemplo_008",
+   "model": "claude-sonnet-5-5",
+   "role": "assistant",
+   "stop_reason": "end_turn",
+   "stop_sequence": null,
+   "type": "message",
+   "usage": {
+    "input_tokens": 110,
+    "output_tokens": 15
+   }
+  }
+ ],
+ "fbc17096482616e0b244cb11e134602d7ad9db3c510aef2654724b3e0b8f1818": [
+  200,
+  {
+   "content": [
+    {
+     "text": "El analizador de ozono de Norte da lecturas negativas tras un corte de energía. Está pedida una fuente de alimentación nueva: hasta entonces, sus datos no valen.",
+     "type": "text"
+    }
+   ],
+   "id": "msg_ejemplo_003",
+   "model": "claude-sonnet-5-5",
+   "role": "assistant",
+   "stop_reason": "end_turn",
+   "stop_sequence": null,
+   "type": "message",
+   "usage": {
+    "input_tokens": 98,
+    "output_tokens": 44
+   }
+  }
+ ]
+}

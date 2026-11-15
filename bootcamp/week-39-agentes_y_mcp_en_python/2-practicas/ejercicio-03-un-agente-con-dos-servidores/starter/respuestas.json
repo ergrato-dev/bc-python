@@ -1,0 +1,215 @@
+{
+ "0180df73045bcd0724348bd4c14e9d4a34d5a22f406b404bc51dc3a9cd92f9f2": [
+  200,
+  {
+   "content": [
+    {
+     "id": "toolu_ejemplo_013",
+     "input": {
+      "pieza": "filtro de partículas"
+     },
+     "name": "consultar",
+     "type": "tool_use"
+    }
+   ],
+   "id": "msg_ejemplo_014",
+   "model": "claude-sonnet-5-5",
+   "role": "assistant",
+   "stop_reason": "tool_use",
+   "stop_sequence": null,
+   "type": "message",
+   "usage": {
+    "input_tokens": 705,
+    "output_tokens": 58
+   }
+  }
+ ],
+ "443537f3a3fb014126a93a17341593302713b0dc30aa8fc2ebddfa36eaae2606": [
+  200,
+  {
+   "content": [
+    {
+     "text": "Miro el estado de Norte.",
+     "type": "text"
+    },
+    {
+     "id": "toolu_ejemplo_006",
+     "input": {
+      "estacion": "Norte"
+     },
+     "name": "estaciones__consultar",
+     "type": "tool_use"
+    }
+   ],
+   "id": "msg_ejemplo_007",
+   "model": "claude-sonnet-5-5",
+   "role": "assistant",
+   "stop_reason": "tool_use",
+   "stop_sequence": null,
+   "type": "message",
+   "usage": {
+    "input_tokens": 1004,
+    "output_tokens": 64
+   }
+  }
+ ],
+ "61eadb532c3dfed63964741aeb97be5e863b9ad9e3d2dc2f4a6577a1d39a2432": [
+  200,
+  {
+   "content": [
+    {
+     "text": "Quedan 12 filtros de partículas en el almacén.",
+     "type": "text"
+    }
+   ],
+   "id": "msg_ejemplo_012",
+   "model": "claude-sonnet-5-5",
+   "role": "assistant",
+   "stop_reason": "end_turn",
+   "stop_sequence": null,
+   "type": "message",
+   "usage": {
+    "input_tokens": 802,
+    "output_tokens": 16
+   }
+  }
+ ],
+ "88a9fe570eaede2c12fc90356701151b62d3e7bebaee8255d112f7b165fbfeda": [
+  200,
+  {
+   "content": [
+    {
+     "text": "Hay dos: reservo una para Norte.",
+     "type": "text"
+    },
+    {
+     "id": "toolu_ejemplo_002",
+     "input": {
+      "estacion": "Norte",
+      "pieza": "fuente de alimentación"
+     },
+     "name": "almacen__reservar",
+     "type": "tool_use"
+    }
+   ],
+   "id": "msg_ejemplo_003",
+   "model": "claude-sonnet-5-5",
+   "role": "assistant",
+   "stop_reason": "tool_use",
+   "stop_sequence": null,
+   "type": "message",
+   "usage": {
+    "input_tokens": 1238,
+    "output_tokens": 79
+   }
+  }
+ ],
+ "9d551581b0c2590b6a9e81cf67d7aa441dd30d1c0db95110b34f1e90eed34d3b": [
+  200,
+  {
+   "content": [
+    {
+     "text": "Sí: el ozono de Norte está apagado porque falla su fuente de alimentación, y en el almacén había 2. He reservado una para Norte; queda 1.",
+     "type": "text"
+    }
+   ],
+   "id": "msg_ejemplo_001",
+   "model": "claude-sonnet-5-5",
+   "role": "assistant",
+   "stop_reason": "end_turn",
+   "stop_sequence": null,
+   "type": "message",
+   "usage": {
+    "input_tokens": 1342,
+    "output_tokens": 47
+   }
+  }
+ ],
+ "b53da80e307881a6436e42b2db5ba4217d549af328acdad9942abc5824043502": [
+  200,
+  {
+   "content": [
+    {
+     "text": "Falla la fuente: miro si hay en el almacén.",
+     "type": "text"
+    },
+    {
+     "id": "toolu_ejemplo_004",
+     "input": {
+      "pieza": "fuente de alimentación"
+     },
+     "name": "almacen__consultar",
+     "type": "tool_use"
+    }
+   ],
+   "id": "msg_ejemplo_005",
+   "model": "claude-sonnet-5-5",
+   "role": "assistant",
+   "stop_reason": "tool_use",
+   "stop_sequence": null,
+   "type": "message",
+   "usage": {
+    "input_tokens": 1127,
+    "output_tokens": 72
+   }
+  }
+ ],
+ "e6b30fb9e05b61f63e9e3b7bbc9b9a32ab4cf7b9d034083f5f92ebd5cb393252": [
+  200,
+  {
+   "content": [
+    {
+     "text": "Solo Sur: su analizador de ozono está en servicio. El de Norte está apagado porque falla la fuente de alimentación.",
+     "type": "text"
+    }
+   ],
+   "id": "msg_ejemplo_008",
+   "model": "claude-sonnet-5-5",
+   "role": "assistant",
+   "stop_reason": "end_turn",
+   "stop_sequence": null,
+   "type": "message",
+   "usage": {
+    "input_tokens": 1301,
+    "output_tokens": 38
+   }
+  }
+ ],
+ "efc7239e848d9a8b415e4bf662d90208e41120715cc754b419f2026caa34089b": [
+  200,
+  {
+   "content": [
+    {
+     "text": "Consulto las dos estaciones de la red.",
+     "type": "text"
+    },
+    {
+     "id": "toolu_ejemplo_009",
+     "input": {
+      "estacion": "Norte"
+     },
+     "name": "estaciones__consultar",
+     "type": "tool_use"
+    },
+    {
+     "id": "toolu_ejemplo_010",
+     "input": {
+      "estacion": "Sur"
+     },
+     "name": "estaciones__consultar",
+     "type": "tool_use"
+    }
+   ],
+   "id": "msg_ejemplo_011",
+   "model": "claude-sonnet-5-5",
+   "role": "assistant",
+   "stop_reason": "tool_use",
+   "stop_sequence": null,
+   "type": "message",
+   "usage": {
+    "input_tokens": 1046,
+    "output_tokens": 102
+   }
+  }
+ ]
+}

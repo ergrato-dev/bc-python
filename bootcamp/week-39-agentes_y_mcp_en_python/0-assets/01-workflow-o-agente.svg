@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" role="img" aria-labelledby="t d">
+  <title id="t">Workflow o agente</title>
+  <desc id="d">En un workflow, tu código fija los pasos: encadenar, enrutar o paralelizar llamadas. En un agente, Claude elige las herramientas en un bucle hasta responder, con un límite de vueltas. El agente cuesta más y es menos predecible.</desc>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#94a3b8"/></marker></defs>
+  <rect width="900" height="460" rx="12" fill="#0f172a"/>
+  <g font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="14" fill="#e2e8f0">
+    <text x="450" y="34" text-anchor="middle" font-size="18" font-weight="bold">¿Quién decide el siguiente paso?</text>
+    <rect x="20" y="60" width="420" height="300" rx="8" fill="#082f49" stroke="#93c5fd"/>
+    <text x="230" y="88" text-anchor="middle" font-size="16" fill="#93c5fd" font-weight="bold">Workflow: tu código</text>
+    <text x="40" y="124" font-size="13" fill="#93c5fd" font-weight="bold">Encadenar</text>
+    <rect x="140" y="108" width="70" height="26" rx="4" fill="#1e293b" stroke="#94a3b8"/><text x="175" y="126" text-anchor="middle" font-size="12">llamada</text>
+    <line x1="212" y1="121" x2="238" y2="121" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+    <rect x="240" y="108" width="70" height="26" rx="4" fill="#1e293b" stroke="#fcd34d"/><text x="275" y="126" text-anchor="middle" font-size="12">puerta</text>
+    <line x1="312" y1="121" x2="338" y2="121" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+    <rect x="340" y="108" width="70" height="26" rx="4" fill="#1e293b" stroke="#94a3b8"/><text x="375" y="126" text-anchor="middle" font-size="12">llamada</text>
+    <text x="40" y="184" font-size="13" fill="#93c5fd" font-weight="bold">Enrutar</text>
+    <rect x="140" y="168" width="80" height="26" rx="4" fill="#1e293b" stroke="#94a3b8"/><text x="180" y="186" text-anchor="middle" font-size="12">clasificar</text>
+    <line x1="222" y1="181" x2="260" y2="162" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+    <line x1="222" y1="181" x2="260" y2="200" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+    <text x="268" y="166" font-size="12">prompt de avería</text><text x="268" y="206" font-size="12">prompt de limpieza</text>
+    <text x="40" y="250" font-size="13" fill="#93c5fd" font-weight="bold">Paralelizar</text>
+    <rect x="140" y="236" width="70" height="22" rx="4" fill="#1e293b" stroke="#94a3b8"/><text x="175" y="252" text-anchor="middle" font-size="11">seguridad</text>
+    <rect x="220" y="236" width="70" height="22" rx="4" fill="#1e293b" stroke="#94a3b8"/><text x="255" y="252" text-anchor="middle" font-size="11">datos</text>
+    <rect x="300" y="236" width="70" height="22" rx="4" fill="#1e293b" stroke="#94a3b8"/><text x="335" y="252" text-anchor="middle" font-size="11">repuestos</text>
+    <text x="40" y="300" font-size="13">Pasos fijos: mismo camino, mismo coste,</text>
+    <text x="40" y="322" font-size="13">fácil de probar. Úsalo si sabes los pasos.</text>
+    <rect x="460" y="60" width="420" height="300" rx="8" fill="#052e16" stroke="#86efac"/>
+    <text x="670" y="88" text-anchor="middle" font-size="16" fill="#86efac" font-weight="bold">Agente: Claude</text>
+    <rect x="490" y="120" width="130" height="50" rx="6" fill="#1e293b" stroke="#86efac"/><text x="555" y="150" text-anchor="middle">Claude</text>
+    <rect x="720" y="120" width="130" height="50" rx="6" fill="#1e293b" stroke="#fcd34d"/><text x="785" y="150" text-anchor="middle">herramientas</text>
+    <path d="M622 135 L718 135" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/><text x="670" y="127" text-anchor="middle" font-size="12">tool_use</text>
+    <path d="M718 158 L622 158" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/><text x="670" y="178" text-anchor="middle" font-size="12">tool_result</text>
+    <line x1="555" y1="172" x2="555" y2="218" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+    <rect x="490" y="220" width="130" height="34" rx="6" fill="#1e293b" stroke="#86efac"/><text x="555" y="242" text-anchor="middle" font-size="13">respuesta</text>
+    <text x="640" y="230" font-size="12">si para por otra razón</text><text x="640" y="248" font-size="12">que tool_use</text>
+    <text x="480" y="300" font-size="13">Pasos que se descubren por el camino.</text>
+    <text x="480" y="322" font-size="13">Con límite de vueltas, presupuesto y permisos.</text>
+    <rect x="20" y="380" width="860" height="60" rx="8" fill="#1e293b" stroke="#94a3b8"/>
+    <text x="450" y="406" text-anchor="middle" font-size="14">Ejercicio 01, la misma nota: una llamada 0.0008 $ · encadenar 0.0013 $ · agente 0.0063 $</text>
+    <text x="450" y="428" text-anchor="middle" font-size="13" fill="#94a3b8">Cada vuelta del agente reenvía toda la conversación: la entrada crece en cada vuelta.</text>
+  </g>
+</svg>

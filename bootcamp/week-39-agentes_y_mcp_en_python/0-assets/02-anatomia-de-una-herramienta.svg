@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" role="img" aria-labelledby="t d">
+  <title id="t">Anatomía de una herramienta</title>
+  <desc id="d">Claude solo ve el nombre, la descripción y el esquema de entrada de una herramienta, y lo que devuelve. Un buen error dice cómo corregir la llamada. Según el daño que puede hacer, una herramienta se permite, se pregunta o se deniega.</desc>
+  <rect width="900" height="430" rx="12" fill="#0f172a"/>
+  <g font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="14" fill="#e2e8f0">
+    <text x="450" y="34" text-anchor="middle" font-size="18" font-weight="bold">Lo que Claude ve de una herramienta, y lo que decide tu código</text>
+    <rect x="20" y="60" width="520" height="350" rx="8" fill="#1e293b" stroke="#93c5fd"/>
+    <text x="40" y="92" font-size="15" fill="#93c5fd" font-weight="bold">Nombre</text><text x="170" y="92" font-size="13">contar_notas: un verbo, sin ambigüedad</text>
+    <text x="40" y="132" font-size="15" fill="#93c5fd" font-weight="bold">Descripción</text><text x="170" y="132" font-size="13">qué hace, cuándo usarla y cuándo no,</text><text x="170" y="152" font-size="13">con unidades y formato del resultado</text>
+    <text x="40" y="192" font-size="15" fill="#93c5fd" font-weight="bold">Esquema</text><text x="170" y="192" font-size="13">tipos, descripciones, límites (k ≤ 20),</text><text x="170" y="212" font-size="13">valores permitidos, pocos argumentos</text>
+    <text x="40" y="252" font-size="15" fill="#86efac" font-weight="bold">Resultado</text><text x="170" y="252" font-size="13">lo justo: ids para citar, nombres que</text><text x="170" y="272" font-size="13">Claude entiende, nada de volcados enteros</text>
+    <text x="40" y="312" font-size="15" fill="#fca5a5" font-weight="bold">Error</text><text x="170" y="312" font-size="13">«tipo desconocido: calibración;</text><text x="170" y="332" font-size="13">valen: averia, calibracion, limpieza»</text>
+    <text x="40" y="380" font-size="13" fill="#94a3b8">Claude no ve tu código: si no está aquí, no lo sabe.</text>
+    <rect x="560" y="60" width="320" height="350" rx="8" fill="#1e293b" stroke="#fcd34d"/>
+    <text x="720" y="92" text-anchor="middle" font-size="15" fill="#fcd34d" font-weight="bold">Antes de ejecutar</text>
+    <rect x="580" y="112" width="280" height="70" rx="6" fill="#052e16" stroke="#86efac"/>
+    <text x="720" y="140" text-anchor="middle" fill="#86efac" font-weight="bold">permitir</text><text x="720" y="164" text-anchor="middle" font-size="13">solo lee</text>
+    <rect x="580" y="196" width="280" height="70" rx="6" fill="#422006" stroke="#fcd34d"/>
+    <text x="720" y="224" text-anchor="middle" fill="#fcd34d" font-weight="bold">preguntar</text><text x="720" y="248" text-anchor="middle" font-size="13">cambia algo que se puede deshacer</text>
+    <rect x="580" y="280" width="280" height="70" rx="6" fill="#450a0a" stroke="#fca5a5"/>
+    <text x="720" y="308" text-anchor="middle" fill="#fca5a5" font-weight="bold">denegar</text><text x="720" y="332" text-anchor="middle" font-size="13">no se deshace, o no es su tarea</text>
+    <text x="720" y="384" text-anchor="middle" font-size="13" fill="#94a3b8">Lo desconocido, denegado.</text>
+  </g>
+</svg>

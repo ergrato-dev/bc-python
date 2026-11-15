@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 450" role="img" aria-labelledby="t d">
+  <title id="t">La arquitectura de MCP</title>
+  <desc id="d">El host, como Claude Code o tu comando agente, tiene un cliente MCP por servidor. Cada servidor ofrece herramientas, recursos y prompts, por stdio o por HTTP. El modelo nunca habla con un servidor: habla con el host.</desc>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#94a3b8"/></marker></defs>
+  <rect width="900" height="450" rx="12" fill="#0f172a"/>
+  <g font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="14" fill="#e2e8f0">
+    <text x="450" y="34" text-anchor="middle" font-size="18" font-weight="bold">MCP: un host, un cliente por servidor</text>
+    <rect x="20" y="60" width="380" height="300" rx="8" fill="#082f49" stroke="#93c5fd"/>
+    <text x="210" y="88" text-anchor="middle" font-size="16" fill="#93c5fd" font-weight="bold">Host</text>
+    <text x="210" y="110" text-anchor="middle" font-size="12" fill="#94a3b8">Claude Code, Claude Desktop, tu comando agente</text>
+    <rect x="40" y="130" width="130" height="50" rx="6" fill="#1e293b" stroke="#86efac"/><text x="105" y="160" text-anchor="middle">modelo</text>
+    <rect x="230" y="130" width="150" height="40" rx="6" fill="#1e293b" stroke="#93c5fd"/><text x="305" y="155" text-anchor="middle" font-size="13">cliente MCP 1</text>
+    <rect x="230" y="200" width="150" height="40" rx="6" fill="#1e293b" stroke="#93c5fd"/><text x="305" y="225" text-anchor="middle" font-size="13">cliente MCP 2</text>
+    <line x1="172" y1="155" x2="228" y2="150" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+    <line x1="172" y1="160" x2="228" y2="218" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+    <text x="40" y="285" font-size="13">Decide qué herramientas ve el modelo,</text>
+    <text x="40" y="307" font-size="13">con qué nombres y con qué permisos.</text>
+    <text x="40" y="329" font-size="13">Lee los recursos y los pone en el prompt.</text>
+    <rect x="520" y="60" width="360" height="135" rx="8" fill="#1e293b" stroke="#fcd34d"/>
+    <text x="700" y="88" text-anchor="middle" font-size="15" fill="#fcd34d" font-weight="bold">Servidor observatorio</text>
+    <text x="540" y="118" font-size="13">herramientas: buscar_notas, contar_notas</text>
+    <text x="540" y="142" font-size="13">recursos: (ninguno)</text>
+    <text x="540" y="166" font-size="13">transporte: stdio (un proceso hijo)</text>
+    <rect x="520" y="215" width="360" height="135" rx="8" fill="#1e293b" stroke="#fcd34d"/>
+    <text x="700" y="243" text-anchor="middle" font-size="15" fill="#fcd34d" font-weight="bold">Servidor remoto</text>
+    <text x="540" y="273" font-size="13">herramientas, recursos y prompts</text>
+    <text x="540" y="297" font-size="13">transporte: HTTP (Streamable HTTP)</text>
+    <text x="540" y="321" font-size="13">con autenticación OAuth</text>
+    <line x1="382" y1="150" x2="518" y2="128" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+    <line x1="382" y1="220" x2="518" y2="282" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+    <text x="450" y="128" text-anchor="middle" font-size="12" fill="#94a3b8">JSON-RPC</text>
+    <rect x="20" y="375" width="860" height="60" rx="8" fill="#1e293b" stroke="#94a3b8"/>
+    <text x="40" y="400" font-size="13"><tspan fill="#fcd34d" font-weight="bold">Herramienta</tspan>: la elige el modelo · <tspan fill="#93c5fd" font-weight="bold">Recurso</tspan>: lo elige la aplicación · <tspan fill="#86efac" font-weight="bold">Prompt</tspan>: lo elige el usuario</text>
+    <text x="40" y="422" font-size="13" fill="#94a3b8">El modelo nunca habla con un servidor: el host ejecuta lo que pide y le devuelve el resultado.</text>
+  </g>
+</svg>

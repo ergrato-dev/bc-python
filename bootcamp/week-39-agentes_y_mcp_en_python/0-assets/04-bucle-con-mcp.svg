@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" role="img" aria-labelledby="t d">
+  <title id="t">El bucle del agente con MCP</title>
+  <desc id="d">El comando agente lista las herramientas del servidor MCP, se las pasa a Claude y, en cada vuelta, ejecuta las que pide con call_tool y le devuelve los resultados con su tool_use_id. Las herramientas consultan PostgreSQL. Para al responder o al agotar las vueltas.</desc>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#94a3b8"/></marker></defs>
+  <rect width="900" height="470" rx="12" fill="#0f172a"/>
+  <g font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="14" fill="#e2e8f0">
+    <text x="450" y="34" text-anchor="middle" font-size="18" font-weight="bold">observatorio agente: una vuelta</text>
+    <rect x="30" y="60" width="160" height="44" rx="6" fill="#1e293b" stroke="#86efac"/><text x="110" y="88" text-anchor="middle">Claude (API)</text>
+    <rect x="270" y="60" width="160" height="44" rx="6" fill="#1e293b" stroke="#93c5fd"/><text x="350" y="88" text-anchor="middle">agent.run</text>
+    <rect x="510" y="60" width="160" height="44" rx="6" fill="#1e293b" stroke="#fcd34d"/><text x="590" y="88" text-anchor="middle">servidor MCP</text>
+    <rect x="730" y="60" width="140" height="44" rx="6" fill="#1e293b" stroke="#c4b5fd"/><text x="800" y="88" text-anchor="middle">PostgreSQL</text>
+    <g stroke="#475569" stroke-width="1" stroke-dasharray="4 4"><line x1="110" y1="106" x2="110" y2="440"/><line x1="350" y1="106" x2="350" y2="440"/><line x1="590" y1="106" x2="590" y2="440"/><line x1="800" y1="106" x2="800" y2="440"/></g>
+    <line x1="350" y1="140" x2="586" y2="140" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/><text x="470" y="132" text-anchor="middle" font-size="12">list_tools (una vez)</text>
+    <line x1="346" y1="180" x2="114" y2="180" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/><text x="230" y="172" text-anchor="middle" font-size="12">pregunta + tools + historial</text>
+    <line x1="114" y1="220" x2="346" y2="220" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/><text x="230" y="212" text-anchor="middle" font-size="12">stop_reason: tool_use</text>
+    <line x1="350" y1="260" x2="586" y2="260" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/><text x="470" y="252" text-anchor="middle" font-size="12">call_tool(contar_notas, args)</text>
+    <line x1="590" y1="290" x2="796" y2="290" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/><text x="695" y="282" text-anchor="middle" font-size="12">SELECT count(*)</text>
+    <line x1="586" y1="330" x2="354" y2="330" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/><text x="470" y="322" text-anchor="middle" font-size="12">17, o un error que dice qué vale</text>
+    <line x1="346" y1="370" x2="114" y2="370" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/><text x="230" y="362" text-anchor="middle" font-size="12">tool_result con tool_use_id</text>
+    <line x1="114" y1="410" x2="346" y2="410" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/><text x="230" y="402" text-anchor="middle" font-size="12">end_turn: respuesta</text>
+    <text x="370" y="200" font-size="12" fill="#94a3b8">vuelta 1, 2… hasta --vueltas</text>
+    <text x="370" y="400" font-size="12" fill="#94a3b8">Run: pasos, vueltas, tokens, coste</text>
+  </g>
+</svg>
