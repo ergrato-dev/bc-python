@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" role="img" aria-labelledby="t d">
+  <title id="t">El PSI del valor, decil a decil</title>
+  <desc id="d">Diez intervalos, los deciles del valor en entrenamiento.csv. En el entrenamiento, cada uno tiene el 10 % de las medidas. En nuevas.csv, con los valores 10 unidades más altos, el primer decil se queda vacío y el último tiene el 43 %. Cada decil suma al PSI (a menos e) por el logaritmo de a entre e; los que más suman son los extremos, y el total es 1.478, deriva grave.</desc>
+  <rect width="900" height="460" rx="12" fill="#0f172a"/>
+  <g font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="13" fill="#e2e8f0">
+    <text x="450" y="32" text-anchor="middle" font-size="18" font-weight="bold">PSI del valor: nuevas.csv frente a entrenamiento.csv</text>
+    <rect x="250" y="48" width="14" height="14" fill="#93c5fd"/><text x="270" y="60">entrenamiento (e): 10 % en cada decil</text>
+    <rect x="530" y="48" width="14" height="14" fill="#fca5a5"/><text x="550" y="60">nuevas (a)</text>
+    <line x1="60" y1="340" x2="860" y2="340" stroke="#475569"/>
+    <rect x="78" y="290.0" width="28" height="50.0" fill="#93c5fd"/>
+    <rect x="110" y="340.0" width="28" height="0.0" fill="#fca5a5"/>
+    <text x="124" y="334.0" text-anchor="middle" font-size="11" fill="#fca5a5">0 %</text>
+    <text x="108" y="358" text-anchor="middle" font-size="11" fill="#94a3b8">0–4.6</text>
+    <text x="108" y="380" text-anchor="middle" font-size="12" fill="#fcd34d">+0.690</text>
+    <rect x="157" y="291.0" width="28" height="49.0" fill="#93c5fd"/>
+    <rect x="189" y="336.0" width="28" height="4.0" fill="#fca5a5"/>
+    <text x="203" y="330.0" text-anchor="middle" font-size="11" fill="#fca5a5">0.8 %</text>
+    <text x="187" y="358" text-anchor="middle" font-size="11" fill="#94a3b8">4.6–10</text>
+    <text x="187" y="380" text-anchor="middle" font-size="12" fill="#fcd34d">+0.225</text>
+    <rect x="236" y="289.0" width="28" height="51.0" fill="#93c5fd"/>
+    <rect x="268" y="318.0" width="28" height="22.0" fill="#fca5a5"/>
+    <text x="282" y="312.0" text-anchor="middle" font-size="11" fill="#fca5a5">4.4 %</text>
+    <text x="266" y="358" text-anchor="middle" font-size="11" fill="#94a3b8">10–14.6</text>
+    <text x="266" y="380" text-anchor="middle" font-size="12" fill="#94a3b8">+0.049</text>
+    <rect x="315" y="290.5" width="28" height="49.5" fill="#93c5fd"/>
+    <rect x="347" y="308.0" width="28" height="32.0" fill="#fca5a5"/>
+    <text x="361" y="302.0" text-anchor="middle" font-size="11" fill="#fca5a5">6.4 %</text>
+    <text x="345" y="358" text-anchor="middle" font-size="11" fill="#94a3b8">14.6–19.5</text>
+    <text x="345" y="380" text-anchor="middle" font-size="12" fill="#94a3b8">+0.015</text>
+    <rect x="394" y="290.5" width="28" height="49.5" fill="#93c5fd"/>
+    <rect x="426" y="306.0" width="28" height="34.0" fill="#fca5a5"/>
+    <text x="440" y="300.0" text-anchor="middle" font-size="11" fill="#fca5a5">6.8 %</text>
+    <text x="424" y="358" text-anchor="middle" font-size="11" fill="#94a3b8">19.5–24.6</text>
+    <text x="424" y="380" text-anchor="middle" font-size="12" fill="#94a3b8">+0.012</text>
+    <rect x="473" y="289.5" width="28" height="50.5" fill="#93c5fd"/>
+    <rect x="505" y="290.0" width="28" height="50.0" fill="#fca5a5"/>
+    <text x="519" y="284.0" text-anchor="middle" font-size="11" fill="#fca5a5">10 %</text>
+    <text x="503" y="358" text-anchor="middle" font-size="11" fill="#94a3b8">24.6–31.2</text>
+    <text x="503" y="380" text-anchor="middle" font-size="12" fill="#94a3b8">+0.000</text>
+    <rect x="552" y="290.5" width="28" height="49.5" fill="#93c5fd"/>
+    <rect x="584" y="293.0" width="28" height="47.0" fill="#fca5a5"/>
+    <text x="598" y="287.0" text-anchor="middle" font-size="11" fill="#fca5a5">9.4 %</text>
+    <text x="582" y="358" text-anchor="middle" font-size="11" fill="#94a3b8">31.2–38.7</text>
+    <text x="582" y="380" text-anchor="middle" font-size="12" fill="#94a3b8">+0.000</text>
+    <rect x="631" y="289.0" width="28" height="51.0" fill="#93c5fd"/>
+    <rect x="663" y="297.0" width="28" height="43.0" fill="#fca5a5"/>
+    <text x="677" y="291.0" text-anchor="middle" font-size="11" fill="#fca5a5">8.6 %</text>
+    <text x="661" y="358" text-anchor="middle" font-size="11" fill="#94a3b8">38.7–48.8</text>
+    <text x="661" y="380" text-anchor="middle" font-size="12" fill="#94a3b8">+0.003</text>
+    <rect x="710" y="290.0" width="28" height="50.0" fill="#93c5fd"/>
+    <rect x="742" y="288.0" width="28" height="52.0" fill="#fca5a5"/>
+    <text x="756" y="282.0" text-anchor="middle" font-size="11" fill="#fca5a5">10.4 %</text>
+    <text x="740" y="358" text-anchor="middle" font-size="11" fill="#94a3b8">48.8–60.1</text>
+    <text x="740" y="380" text-anchor="middle" font-size="12" fill="#94a3b8">+0.000</text>
+    <rect x="789" y="290.0" width="28" height="50.0" fill="#93c5fd"/>
+    <rect x="821" y="124.0" width="28" height="216.0" fill="#fca5a5"/>
+    <text x="835" y="118.0" text-anchor="middle" font-size="11" fill="#fca5a5">43.2 %</text>
+    <text x="819" y="358" text-anchor="middle" font-size="11" fill="#94a3b8">60.1–76.3</text>
+    <text x="819" y="380" text-anchor="middle" font-size="12" fill="#fcd34d">+0.483</text>
+    <text x="30" y="358" font-size="11" fill="#94a3b8">valor</text>
+    <text x="30" y="380" font-size="11" fill="#fcd34d">PSI</text>
+    <rect x="60" y="398" width="800" height="44" rx="8" fill="#1e293b" stroke="#334155"/>
+    <text x="460" y="425" text-anchor="middle">Cada decil suma (a − e) · ln(a / e). Total: 1.478, grave. Un 0 cuenta como 0.0001.</text>
+  </g>
+</svg>

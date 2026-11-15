@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" role="img" aria-labelledby="t d">
+  <title id="t">El ciclo de vida de un modelo</title>
+  <desc id="d">Una instantánea de datos entra a entrenar y validar; el modelo se registra como una versión nueva; la puerta decide si pasa a producción; la API sirve la versión de producción; deriva compara los datos nuevos con el perfil del entrenamiento y, si derivan, una persona mira los datos y se vuelve a entrenar con una instantánea nueva.</desc>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#94a3b8"/></marker></defs>
+  <rect width="900" height="440" rx="12" fill="#0f172a"/>
+  <g font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="14" fill="#e2e8f0">
+    <text x="450" y="34" text-anchor="middle" font-size="18" font-weight="bold">La vida de un modelo después del notebook</text>
+    <rect x="30" y="80" width="150" height="70" rx="8" fill="#1e293b" stroke="#fcd34d"/>
+    <text x="105" y="110" text-anchor="middle" font-weight="bold" fill="#fcd34d">Datos</text>
+    <text x="105" y="132" text-anchor="middle" font-size="12" fill="#94a3b8">instantánea + sha256</text>
+    <rect x="240" y="80" width="170" height="70" rx="8" fill="#1e293b" stroke="#93c5fd"/>
+    <text x="325" y="110" text-anchor="middle" font-weight="bold" fill="#93c5fd">Entrenar y validar</text>
+    <text x="325" y="132" text-anchor="middle" font-size="12" fill="#94a3b8">validación por pliegues</text>
+    <rect x="470" y="80" width="170" height="70" rx="8" fill="#1e293b" stroke="#93c5fd"/>
+    <text x="555" y="110" text-anchor="middle" font-weight="bold" fill="#93c5fd">Registrar</text>
+    <text x="555" y="132" text-anchor="middle" font-size="12" fill="#94a3b8">run + versión nueva</text>
+    <rect x="700" y="80" width="170" height="70" rx="8" fill="#1e293b" stroke="#f9a8d4"/>
+    <text x="785" y="110" text-anchor="middle" font-weight="bold" fill="#f9a8d4">La puerta</text>
+    <text x="785" y="132" text-anchor="middle" font-size="12" fill="#94a3b8">¿gana y no empeora?</text>
+    <line x1="182" y1="115" x2="238" y2="115" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+    <line x1="412" y1="115" x2="468" y2="115" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+    <line x1="642" y1="115" x2="698" y2="115" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+    <rect x="700" y="230" width="170" height="70" rx="8" fill="#052e16" stroke="#86efac"/>
+    <text x="785" y="260" text-anchor="middle" font-weight="bold" fill="#86efac">Producción</text>
+    <text x="785" y="282" text-anchor="middle" font-size="12" fill="#94a3b8">el alias se mueve</text>
+    <line x1="785" y1="152" x2="785" y2="228" stroke="#86efac" stroke-width="2" marker-end="url(#a)"/>
+    <text x="795" y="195" font-size="12" fill="#86efac">sí</text>
+    <text x="700" y="178" text-anchor="end" font-size="12" fill="#94a3b8">no: se queda registrada, con su razón</text>
+    <rect x="470" y="230" width="170" height="70" rx="8" fill="#1e293b" stroke="#86efac"/>
+    <text x="555" y="260" text-anchor="middle" font-weight="bold" fill="#86efac">Servir</text>
+    <text x="555" y="282" text-anchor="middle" font-size="12" fill="#94a3b8">POST /predict</text>
+    <line x1="698" y1="265" x2="642" y2="265" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+    <rect x="240" y="230" width="170" height="70" rx="8" fill="#1e293b" stroke="#fca5a5"/>
+    <text x="325" y="260" text-anchor="middle" font-weight="bold" fill="#fca5a5">Vigilar la deriva</text>
+    <text x="325" y="282" text-anchor="middle" font-size="12" fill="#94a3b8">datos nuevos frente al perfil</text>
+    <line x1="468" y1="265" x2="412" y2="265" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+    <path d="M240 265 H105 V152" fill="none" stroke="#fca5a5" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#a)"/>
+    <text x="172" y="290" text-anchor="middle" font-size="12" fill="#fca5a5">deriva grave:</text>
+    <text x="172" y="308" text-anchor="middle" font-size="12" fill="#fca5a5">mira los datos y reentrena</text>
+    <rect x="30" y="350" width="840" height="60" rx="8" fill="#1e293b" stroke="#334155"/>
+    <text x="450" y="376" text-anchor="middle" font-size="13">Seguimiento: qué datos, qué parámetros, qué métrica · Registro: versiones y un alias</text>
+    <text x="450" y="397" text-anchor="middle" font-size="13" fill="#94a3b8">Servicio: una versión fija por proceso · Vigilancia: PSI por columna, con un código de salida</text>
+  </g>
+</svg>

@@ -174,4 +174,4 @@ En los ejercicios, cada paso descomentado da la salida que muestra su README.
 
 | Anterior | Actual | Siguiente |
 | -------- | ------ | --------- |
-| [Semana 38](../week-38-rag_embeddings_pgvector_en_postgresql_y_evaluacion/README.md) | **Semana 39** | Semana 40 (próximamente) |
+| [Semana 38](../week-38-rag_embeddings_pgvector_en_postgresql_y_evaluacion/README.md) | **Semana 39** | [Semana 40](../week-40-mlops_mlflow_servir_el_modelo_con_fastapi_y_drift/README.md) |

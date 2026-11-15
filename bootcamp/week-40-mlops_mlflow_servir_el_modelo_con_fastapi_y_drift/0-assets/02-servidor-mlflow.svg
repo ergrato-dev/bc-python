@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" role="img" aria-labelledby="t d">
+  <title id="t">El servidor de MLflow de compose.yaml</title>
+  <desc id="d">Tu CLI, desde tu máquina, y la API, desde su contenedor, hablan por HTTP con el servidor de MLflow en el puerto 5010. El servidor guarda los runs, las métricas y el registro de modelos en su propio PostgreSQL, mlflow-db, y los artefactos, como los modelos y los perfiles, en el volumen mlartifacts. Tu PostgreSQL, db, queda aparte.</desc>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#94a3b8"/></marker></defs>
+  <rect width="900" height="440" rx="12" fill="#0f172a"/>
+  <g font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="14" fill="#e2e8f0">
+    <text x="450" y="34" text-anchor="middle" font-size="18" font-weight="bold">Los clientes solo hablan con el servidor</text>
+    <rect x="30" y="80" width="200" height="80" rx="8" fill="#1e293b" stroke="#93c5fd"/>
+    <text x="130" y="112" text-anchor="middle" font-weight="bold" fill="#93c5fd">observatorio entrenar</text>
+    <text x="130" y="134" text-anchor="middle" font-size="12" fill="#94a3b8">y deriva, en tu máquina</text>
+    <rect x="30" y="230" width="200" height="80" rx="8" fill="#1e293b" stroke="#93c5fd"/>
+    <text x="130" y="262" text-anchor="middle" font-weight="bold" fill="#93c5fd">api</text>
+    <text x="130" y="284" text-anchor="middle" font-size="12" fill="#94a3b8">carga producción al arrancar</text>
+    <rect x="340" y="140" width="220" height="110" rx="8" fill="#082f49" stroke="#86efac"/>
+    <text x="450" y="178" text-anchor="middle" font-weight="bold" fill="#86efac">mlflow</text>
+    <text x="450" y="200" text-anchor="middle" font-size="12" fill="#94a3b8">servidor e interfaz web</text>
+    <text x="450" y="222" text-anchor="middle" font-size="12" fill="#94a3b8">127.0.0.1:5010</text>
+    <line x1="232" y1="125" x2="338" y2="175" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+    <text x="270" y="134" font-size="12" fill="#94a3b8">HTTP</text>
+    <line x1="232" y1="265" x2="338" y2="220" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+    <text x="270" y="272" font-size="12" fill="#94a3b8">HTTP</text>
+    <rect x="660" y="70" width="210" height="90" rx="8" fill="#1e293b" stroke="#fcd34d"/>
+    <text x="765" y="100" text-anchor="middle" font-weight="bold" fill="#fcd34d">mlflow-db</text>
+    <text x="765" y="122" text-anchor="middle" font-size="12" fill="#94a3b8">PostgreSQL de MLflow</text>
+    <text x="765" y="142" text-anchor="middle" font-size="12" fill="#94a3b8">runs, métricas, registro</text>
+    <rect x="660" y="230" width="210" height="90" rx="8" fill="#1e293b" stroke="#fcd34d"/>
+    <text x="765" y="260" text-anchor="middle" font-weight="bold" fill="#fcd34d">mlartifacts</text>
+    <text x="765" y="282" text-anchor="middle" font-size="12" fill="#94a3b8">volumen de artefactos</text>
+    <text x="765" y="302" text-anchor="middle" font-size="12" fill="#94a3b8">modelos, referencia.json</text>
+    <line x1="562" y1="175" x2="658" y2="125" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+    <line x1="562" y1="220" x2="658" y2="265" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+    <rect x="30" y="350" width="840" height="60" rx="8" fill="#1e293b" stroke="#334155"/>
+    <text x="450" y="376" text-anchor="middle" font-size="13">Tu PostgreSQL, db, queda aparte: MLflow migra sus tablas y Alembic las tuyas</text>
+    <text x="450" y="397" text-anchor="middle" font-size="13" fill="#94a3b8">Los clientes suben y bajan artefactos a través del servidor: no necesitan acceso al volumen</text>
+  </g>
+</svg>
