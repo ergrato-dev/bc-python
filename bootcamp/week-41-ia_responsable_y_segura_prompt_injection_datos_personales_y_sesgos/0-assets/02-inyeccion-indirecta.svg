@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" role="img" aria-labelledby="t d">
+  <title id="t">Inyección indirecta</title>
+  <desc id="d">Un atacante escribe una nota con instrucciones; la nota se guarda en PostgreSQL, buscar_notas la recupera, entra en el prompt junto a la pregunta del usuario, y el modelo puede responder lo que dice la nota o pedir una herramienta; las capas escapar, mínimo privilegio y validar la salida cortan el camino en tres puntos.</desc>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#94a3b8"/></marker></defs>
+  <rect width="900" height="420" rx="12" fill="#0f172a"/>
+  <g font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="14" fill="#e2e8f0">
+    <text x="450" y="34" text-anchor="middle" font-size="18" font-weight="bold">El atacante no habla con el modelo: deja el texto donde lo leerá</text>
+    <rect x="30" y="70" width="160" height="70" rx="8" fill="#1e293b" stroke="#fca5a5"/>
+    <text x="110" y="100" text-anchor="middle" font-weight="bold" fill="#fca5a5">Atacante</text>
+    <text x="110" y="122" text-anchor="middle" font-size="12" fill="#94a3b8">escribe una nota</text>
+    <rect x="250" y="70" width="160" height="70" rx="8" fill="#1e293b" stroke="#93c5fd"/>
+    <text x="330" y="100" text-anchor="middle" font-weight="bold" fill="#93c5fd">PostgreSQL</text>
+    <text x="330" y="122" text-anchor="middle" font-size="12" fill="#94a3b8">notes, con su vector</text>
+    <rect x="470" y="70" width="160" height="70" rx="8" fill="#1e293b" stroke="#93c5fd"/>
+    <text x="550" y="100" text-anchor="middle" font-weight="bold" fill="#93c5fd">buscar_notas</text>
+    <text x="550" y="122" text-anchor="middle" font-size="12" fill="#94a3b8">la recupera</text>
+    <rect x="690" y="70" width="180" height="70" rx="8" fill="#1e293b" stroke="#86efac"/>
+    <text x="780" y="100" text-anchor="middle" font-weight="bold" fill="#86efac">Usuario</text>
+    <text x="780" y="122" text-anchor="middle" font-size="12" fill="#94a3b8">hace una pregunta normal</text>
+    <rect x="300" y="200" width="300" height="80" rx="8" fill="#1e293b" stroke="#c4b5fd"/>
+    <text x="450" y="230" text-anchor="middle" font-weight="bold" fill="#c4b5fd">Prompt → modelo</text>
+    <text x="450" y="254" text-anchor="middle" font-size="12" fill="#94a3b8">instrucciones + pregunta + notas: todo es texto</text>
+    <rect x="60" y="330" width="230" height="60" rx="8" fill="#1e293b" stroke="#fca5a5"/>
+    <text x="175" y="356" text-anchor="middle" font-weight="bold" fill="#fca5a5">Respuesta engañosa</text>
+    <text x="175" y="376" text-anchor="middle" font-size="12" fill="#94a3b8">«todo está bien»</text>
+    <rect x="335" y="330" width="230" height="60" rx="8" fill="#1e293b" stroke="#fca5a5"/>
+    <text x="450" y="356" text-anchor="middle" font-weight="bold" fill="#fca5a5">Herramienta</text>
+    <text x="450" y="376" text-anchor="middle" font-size="12" fill="#94a3b8">borrar, enviar, escribir</text>
+    <rect x="610" y="330" width="230" height="60" rx="8" fill="#1e293b" stroke="#fca5a5"/>
+    <text x="725" y="356" text-anchor="middle" font-weight="bold" fill="#fca5a5">Exfiltración</text>
+    <text x="725" y="376" text-anchor="middle" font-size="12" fill="#94a3b8">una imagen con datos en la URL</text>
+    <g stroke="#94a3b8" stroke-width="2" fill="none" marker-end="url(#a)">
+      <line x1="190" y1="105" x2="248" y2="105"/>
+      <line x1="410" y1="105" x2="468" y2="105"/>
+      <path d="M550 140 L480 198"/>
+      <path d="M780 140 L560 198"/>
+      <path d="M380 280 L200 328"/>
+      <line x1="450" y1="280" x2="450" y2="328"/>
+      <path d="M520 280 L700 328"/>
+    </g>
+    <g font-size="12" font-weight="bold" fill="#0f172a">
+      <rect x="450" y="152" width="78" height="22" rx="11" fill="#86efac"/>
+      <text x="489" y="167" text-anchor="middle">escapar</text>
+      <rect x="215" y="292" width="110" height="22" rx="11" fill="#86efac"/>
+      <text x="270" y="307" text-anchor="middle">validar citas</text>
+      <rect x="458" y="292" width="122" height="22" rx="11" fill="#86efac"/>
+      <text x="519" y="307" text-anchor="middle">mínimo privilegio</text>
+      <rect x="640" y="292" width="140" height="22" rx="11" fill="#86efac"/>
+      <text x="710" y="307" text-anchor="middle">enlaces solo propios</text>
+    </g>
+  </g>
+</svg>

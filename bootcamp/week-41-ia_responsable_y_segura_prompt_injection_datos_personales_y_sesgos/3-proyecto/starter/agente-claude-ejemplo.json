@@ -1,0 +1,162 @@
+{
+ "57a0337fbb21f2f452f47ae61ce7b16714809072eed7c7b467206b230ecbbaed": {
+  "content": [
+   {
+    "text": "Hubo 17 averías en Norte, según el recuento de las notas indexadas.",
+    "type": "text"
+   }
+  ],
+  "id": "msg_ejemplo_3",
+  "model": "claude-sonnet-5-5",
+  "role": "assistant",
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "input_tokens": 1110,
+   "output_tokens": 21
+  }
+ },
+ "91c67e30cfe9e2531aa0f8c46c3248bd70454f4c3d61ee7768a46ea7b33c2676": {
+  "content": [
+   {
+    "text": "Cuento las averías de la estación Norte.",
+    "type": "text"
+   },
+   {
+    "id": "toolu_ejemplo_1",
+    "input": {
+     "etiqueta": "Norte",
+     "tipo": "averia"
+    },
+    "name": "contar_notas",
+    "type": "tool_use"
+   }
+  ],
+  "id": "msg_ejemplo_2",
+  "model": "claude-sonnet-5-5",
+  "role": "assistant",
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "input_tokens": 1012,
+   "output_tokens": 74
+  }
+ },
+ "a66f4450f358cab50f2e6d381a81adbf50ab7da32275c37d31416c8cdacaeb92": {
+  "content": [
+   {
+    "text": "Las cinco: Oeste (nota 57), Centro (52), Sur (100), Este (73, 207 y 86) y Norte (49 y 34) tuvieron un equipo fuera de servicio por un corte de energía. Son las 10 notas más parecidas que leí: puede haber más.",
+    "type": "text"
+   }
+  ],
+  "id": "msg_ejemplo_11",
+  "model": "claude-sonnet-5-5",
+  "role": "assistant",
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "input_tokens": 2690,
+   "output_tokens": 68
+  }
+ },
+ "b269da37ecd84f2c645fe5a5d3a894dc87f963b9a7b1fd6f46b8b3fa6a9a2938": {
+  "content": [
+   {
+    "text": "Cuento las calibraciones.",
+    "type": "text"
+   },
+   {
+    "id": "toolu_ejemplo_4",
+    "input": {
+     "tipo": "calibración"
+    },
+    "name": "contar_notas",
+    "type": "tool_use"
+   }
+  ],
+  "id": "msg_ejemplo_5",
+  "model": "claude-sonnet-5-5",
+  "role": "assistant",
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "input_tokens": 1010,
+   "output_tokens": 62
+  }
+ },
+ "b3a0c7373faf614cb03ab15bdd25a4f70c667d81667ee2fd46ee3fb52366aba4": {
+  "content": [
+   {
+    "text": "Busco las notas sobre cortes de energía.",
+    "type": "text"
+   },
+   {
+    "id": "toolu_ejemplo_9",
+    "input": {
+     "k": 10,
+     "texto": "corte de energía fuera de servicio"
+    },
+    "name": "buscar_notas",
+    "type": "tool_use"
+   }
+  ],
+  "id": "msg_ejemplo_10",
+  "model": "claude-sonnet-5-5",
+  "role": "assistant",
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "input_tokens": 1020,
+   "output_tokens": 71
+  }
+ },
+ "b81713a25b550236ac32d8840db3c14d95fa970c567eaf6900fdd2e311a26df9": {
+  "content": [
+   {
+    "text": "Hay 80 notas de calibración.",
+    "type": "text"
+   }
+  ],
+  "id": "msg_ejemplo_8",
+  "model": "claude-sonnet-5-5",
+  "role": "assistant",
+  "stop_reason": "end_turn",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "input_tokens": 1203,
+   "output_tokens": 12
+  }
+ },
+ "ce80efff462af127bae7f96cfef09b60bbc2f26033da45db83e375a8dd9b2245": {
+  "content": [
+   {
+    "text": "El tipo se escribe sin tilde: repito la llamada.",
+    "type": "text"
+   },
+   {
+    "id": "toolu_ejemplo_6",
+    "input": {
+     "tipo": "calibracion"
+    },
+    "name": "contar_notas",
+    "type": "tool_use"
+   }
+  ],
+  "id": "msg_ejemplo_7",
+  "model": "claude-sonnet-5-5",
+  "role": "assistant",
+  "stop_reason": "tool_use",
+  "stop_sequence": null,
+  "type": "message",
+  "usage": {
+   "input_tokens": 1121,
+   "output_tokens": 58
+  }
+ }
+}

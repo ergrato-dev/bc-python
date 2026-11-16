@@ -72,7 +72,7 @@ La columna **Estado** dice la verdad sobre el repositorio: ✅ la semana está p
 | 38 | [RAG: embeddings, pgvector en PostgreSQL y evaluación](week-38-rag_embeddings_pgvector_en_postgresql_y_evaluacion/README.md) | ✅ |
 | 39 | [Agentes y MCP en Python](week-39-agentes_y_mcp_en_python/README.md) | ✅ |
 | 40 | [MLOps: MLflow, servir el modelo con FastAPI y drift](week-40-mlops_mlflow_servir_el_modelo_con_fastapi_y_drift/README.md) | ✅ |
-| 41 | IA responsable y segura: prompt injection, datos personales y sesgos | ⬜ |
+| 41 | [IA responsable y segura: prompt injection, datos personales y sesgos](week-41-ia_responsable_y_segura_prompt_injection_datos_personales_y_sesgos/README.md) | ✅ |
 | 42 | Capstone | ⬜ |
 
 ---

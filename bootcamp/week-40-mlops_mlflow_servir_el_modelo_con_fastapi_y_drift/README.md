@@ -174,4 +174,4 @@ En los ejercicios, cada paso descomentado da la salida que muestra su README.
 
 | Anterior | Actual | Siguiente |
 | -------- | ------ | --------- |
-| [Semana 39](../week-39-agentes_y_mcp_en_python/README.md) | **Semana 40** | Semana 41 (próximamente) |
+| [Semana 39](../week-39-agentes_y_mcp_en_python/README.md) | **Semana 40** | [Semana 41](../week-41-ia_responsable_y_segura_prompt_injection_datos_personales_y_sesgos/README.md) |
