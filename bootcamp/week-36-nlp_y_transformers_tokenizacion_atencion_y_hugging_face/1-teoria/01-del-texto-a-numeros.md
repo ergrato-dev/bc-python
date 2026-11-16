@@ -13,7 +13,7 @@
 
 ## 1. El texto libre de tu dominio
 
-Hasta ahora tu Observatorio solo tenía números: una etiqueta y un valor. Pero en casi todos los dominios hay también **texto libre**: notas de mantenimiento, comentarios de clientes, observaciones de un técnico (`docs/dominios.md`, columna "Texto libre"). Nadie lo lee entero, y ahí suele estar lo que explica los números: por qué una estación marcó cero toda la mañana.
+Hasta ahora tu Observatorio solo tenía números: una etiqueta y un valor. Pero en casi todos los dominios hay también **texto libre**: notas de mantenimiento, comentarios de clientes, observaciones de un técnico. Nadie lo lee entero, y ahí suele estar lo que explica los números: por qué una estación marcó cero toda la mañana.
 
 **NLP** (*Natural Language Processing*, procesamiento del lenguaje natural) es convertir ese texto en algo que un programa pueda contar, comparar o clasificar. Esta semana la tarea es una: **clasificar** cada nota en un tipo (avería, limpieza, calibración), como la regresión logística de la semana 31 clasificaba medidas.
 

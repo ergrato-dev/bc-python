@@ -16,6 +16,6 @@ Reglas duras:
 - SVG según necesidad real de la teoría; cada SVG se referencia desde una teoría. Tema oscuro, colores planos (sin degradados), solo fuentes sans-serif (nada de monospace).
 - Todo `.md` de semana termina con tabla `## 🔗 Navegación` (Anterior | Actual | Siguiente).
 - Rúbrica 30/40/30 (conocimiento/desempeño/producto), mínimo 70% por evidencia.
-- Dominios por aprendiz (`docs/dominios.md`); un proyecto hilo conductor (`docs/proyecto-hilo-conductor.md`).
+- Dominios por aprendiz; un proyecto hilo conductor (`docs/proyecto-hilo-conductor.md`).
 - Una semana por tanda, un commit por semana. El contenido de la versión anterior (36 semanas) vive en el tag `legacy-36w`.
 - Antes de cada commit: `./scripts/verificar-enlaces.sh` en verde. Al publicar una semana, marcarla ✅ en `bootcamp/README.md`.

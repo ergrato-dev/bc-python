@@ -60,7 +60,7 @@ NumPy, pandas, scikit-learn, PyTorch y los SDK de los principales proveedores de
 
 ### 🧭 Proyecto hilo conductor
 
-Un solo repositorio, el **Observatorio de datos** de tu dominio (calidad del aire, agricultura, turismo, mesa de ayuda…), que crece cada semana: de un script que lee un CSV a un sistema con API, PostgreSQL, análisis, modelos y un asistente con RAG. Detalle en [docs/proyecto-hilo-conductor.md](docs/proyecto-hilo-conductor.md); elige tu dominio en [docs/dominios.md](docs/dominios.md).
+Un solo repositorio, el **Observatorio de datos** de tu dominio (calidad del aire, agricultura, turismo, mesa de ayuda…), que crece cada semana: de un script que lee un CSV a un sistema con API, PostgreSQL, análisis, modelos y un asistente con RAG. Detalle en [docs/proyecto-hilo-conductor.md](docs/proyecto-hilo-conductor.md). El instructor te asigna el dominio.
 
 ---
 
@@ -116,7 +116,7 @@ cd bc-python
 ```
 
 1. Prepara tu máquina: [docs/setup.md](docs/setup.md).
-2. Recibe tu dominio asignado: [docs/dominios.md](docs/dominios.md).
+2. Recibe del instructor tu dominio asignado.
 3. Empieza por la Semana 01 desde el [índice del bootcamp](bootcamp/README.md).
 
 Antes de publicar un cambio en el contenido, desde la raíz:

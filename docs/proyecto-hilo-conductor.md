@@ -1,6 +1,6 @@
 # Proyecto hilo conductor: Observatorio de datos
 
-Un sistema en Python que **recoge, guarda, analiza y predice** datos de tu dominio ([dominios.md](dominios.md)), y al final responde preguntas en lenguaje natural sobre ellos. Cada semana añade una capa al mismo repositorio: nada se descarta, todo se mejora.
+Un sistema en Python que **recoge, guarda, analiza y predice** datos de tu dominio, y al final responde preguntas en lenguaje natural sobre ellos. Cada semana añade una capa al mismo repositorio: nada se descarta, todo se mejora.
 
 | Fase | Semanas | Qué crece |
 |---|---|---|
@@ -26,6 +26,5 @@ Un sistema en Python que **recoge, guarda, analiza y predice** datos de tu domin
 
 | Anterior | Actual | Siguiente |
 | -------- | ------ | --------- |
-| [Dominios](dominios.md) | **Proyecto hilo conductor** | [Versiones del stack](stack-versions.md) |
 
 ← [Volver al inicio del bootcamp](../README.md)

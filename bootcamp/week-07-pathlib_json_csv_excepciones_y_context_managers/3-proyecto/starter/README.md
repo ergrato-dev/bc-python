@@ -1,6 +1,6 @@
 # Observatorio de datos — <tu dominio>
 
-Dominio: <escribe aquí tu dominio de docs/dominios.md>.
+Dominio: <escribe aquí el dominio que te asignó el instructor>.
 
 Qué registra: <una frase>. Medida principal: <medida y unidad>.
 

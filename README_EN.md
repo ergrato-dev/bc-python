@@ -35,7 +35,7 @@ Week index with status: [bootcamp/README.md](bootcamp/README.md) · Pinned versi
 
 ## 🧭 Thread project
 
-One repository per learner, the **Data Observatory** of their own domain, that grows every week: from a script that reads a CSV to a system with an API, PostgreSQL, analysis, models and a RAG assistant. See [docs/proyecto-hilo-conductor.md](docs/proyecto-hilo-conductor.md) and [docs/dominios.md](docs/dominios.md).
+One repository per learner, the **Data Observatory** of their own domain, that grows every week: from a script that reads a CSV to a system with an API, PostgreSQL, analysis, models and a RAG assistant. See [docs/proyecto-hilo-conductor.md](docs/proyecto-hilo-conductor.md). The instructor assigns each learner a domain.
 
 ## 📄 License
 

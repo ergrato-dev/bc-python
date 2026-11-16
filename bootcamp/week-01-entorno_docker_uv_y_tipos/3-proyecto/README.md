@@ -16,7 +16,7 @@ El primer archivo del proyecto que te acompaña las 42 semanas ([proyecto hilo c
 
 ### 1. Tu dominio
 
-Tu instructor te asigna un dominio de [`docs/dominios.md`](../../../docs/dominios.md). Anota tres cosas: qué registras, la medida principal con su unidad, y su rango razonable (mínimo y máximo).
+Tu instructor te asigna un dominio. Anota tres cosas: qué registras, la medida principal con su unidad, y su rango razonable (mínimo y máximo).
 
 | Ejemplo (calidad del aire) | Tu dominio |
 |---|---|

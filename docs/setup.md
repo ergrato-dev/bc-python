@@ -95,6 +95,5 @@ La primera vez, `uv` descarga Python y crea `.venv/` dentro del starter. No suba
 
 | Anterior | Actual | Siguiente |
 | -------- | ------ | --------- |
-| [Inicio del bootcamp](../README.md) | **Preparar tu máquina** | [Dominios](dominios.md) |
 
 ← [Volver al inicio del bootcamp](../README.md)
