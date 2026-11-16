@@ -2,7 +2,7 @@
 
 42 semanas · 18 h/semana · 756 horas. Autoestudio asincrónico, 100% práctico, con un solo proyecto, el **Observatorio de datos** de tu dominio, que crece cada semana.
 
-La columna **Estado** dice la verdad sobre el repositorio: ✅ la semana está publicada al estándar de [`CLAUDE.md`](../CLAUDE.md), ⬜ todavía no se escribió. Las semanas sin publicar no llevan enlace. El contenido se escribe en orden.
+Las 42 semanas están publicadas al estándar de [`CLAUDE.md`](../CLAUDE.md): cada número y cada tema enlazan al README de su semana.
 
 ---
 
