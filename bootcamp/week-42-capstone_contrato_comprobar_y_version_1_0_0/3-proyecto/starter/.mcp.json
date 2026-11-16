@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "observatorio": {"command": "uv", "args": ["run", "observatorio", "mcp"]}
+  }
+}

@@ -1,0 +1,153 @@
+# Seis servicios: `db`, el PostgreSQL del Observatorio; `app`, tus tests, con la etapa
+# `test` del Dockerfile; `api`, la API HTTP, con la etapa `runtime`; `mlflow`, el servidor
+# de MLflow, con la etapa `mlflow`, y `mlflow-db`, su PostgreSQL; y `notebook`,
+# JupyterLab, con la etapa `notebook` y solo con `--profile notebook`.
+# Usuario y contraseña de desarrollo, solo para tu máquina: en un servidor de verdad
+# irían en un secreto, nunca en un archivo de Git.
+services:
+  db:
+    # PostgreSQL 18 con la extensión pgvector ya instalada: la imagen oficial no la trae.
+    image: pgvector/pgvector:0.8.7-pg18-trixie@sha256:ab49524d18df7200b74ac9a475e1db6297fc1eb57da4c214c63d10ecc4b754fa
+    environment:
+      POSTGRES_USER: observatorio
+      POSTGRES_PASSWORD: observatorio
+      POSTGRES_DB: observatorio
+    # 127.0.0.1: el puerto solo se abre a tu máquina, no a la red en la que estés.
+    ports:
+      - "127.0.0.1:5432:5432"
+    # Los datos sobreviven a `docker compose down`; `down -v` los borra.
+    volumes:
+      - pgdata:/var/lib/postgresql
+    # `app` espera a que PostgreSQL acepte conexiones, no solo a que el contenedor arranque.
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "observatorio", "-d", "observatorio"]
+      interval: 2s
+      timeout: 5s
+      retries: 15
+
+  app:
+    # La etapa `test` del Dockerfile: con las dependencias de desarrollo y los tests.
+    build:
+      context: .
+      target: test
+    image: local/observatorio:week-41-test
+    environment:
+      # Dentro de la red de compose, PostgreSQL se llama `db`, no 127.0.0.1.
+      OBSERVATORIO_DATABASE_URL: postgresql+psycopg://observatorio:observatorio@db:5432/observatorio
+      OBSERVATORIO_TEST_DATABASE_URL: postgresql+psycopg://observatorio:observatorio@db:5432/observatorio_test
+    depends_on:
+      db:
+        condition: service_healthy
+
+  api:
+    # La etapa `runtime`: la imagen pequeña, sin uv ni herramientas de desarrollo, cuya
+    # orden ya es servir en 0.0.0.0.
+    build:
+      context: .
+      target: runtime
+    image: local/observatorio:week-41
+    # Nada en la imagen se puede modificar mientras corre, salvo /tmp, que vive en
+    # memoria y se pierde al parar.
+    read_only: true
+    tmpfs:
+      - /tmp
+    # Sin capacidades especiales de Linux (cambiar de usuario, abrir puertos bajos...)
+    # y sin poder ganar privilegios nuevos, aunque haya un programa setuid en la imagen.
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    environment:
+      OBSERVATORIO_DATABASE_URL: postgresql+psycopg://observatorio:observatorio@db:5432/observatorio
+      # Al arrancar, la API carga de aquí el modelo en producción para POST /predict. Sin
+      # depends_on: si MLflow no está, la API arranca igual, y /predict contesta 503.
+      OBSERVATORIO_MLFLOW_URI: http://mlflow:5010
+    # Fuera del contenedor, el puerto solo se abre a tu máquina, como el de PostgreSQL.
+    ports:
+      - "127.0.0.1:8000:8000"
+    depends_on:
+      db:
+        condition: service_healthy
+    # `docker compose up --wait` espera a que /health conteste 200. La imagen no trae
+    # curl: lo pregunta Python, que sí está.
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health')"
+      interval: 2s
+      timeout: 5s
+      retries: 15
+
+  mlflow-db:
+    # La base de MLflow, aparte de la tuya: MLflow crea sus propias tablas, y las de tu
+    # Observatorio son de Alembic. La misma imagen que `db`, para no descargar otra.
+    image: pgvector/pgvector:0.8.7-pg18-trixie@sha256:ab49524d18df7200b74ac9a475e1db6297fc1eb57da4c214c63d10ecc4b754fa
+    environment:
+      POSTGRES_USER: mlflow
+      POSTGRES_PASSWORD: mlflow
+      POSTGRES_DB: mlflow
+    # Sin `ports`: solo el servidor de MLflow, dentro de la red de compose, habla con ella.
+    volumes:
+      - mlflowdata:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "mlflow", "-d", "mlflow"]
+      interval: 2s
+      timeout: 5s
+      retries: 15
+
+  mlflow:
+    build:
+      context: .
+      target: mlflow
+    image: local/observatorio:week-41-mlflow
+    # Los runs y el registro, en mlflow-db; los artefactos (modelos, perfiles), en un
+    # volumen. Los clientes suben y bajan los artefactos a través del servidor: ni tu
+    # máquina ni la API necesitan acceso al volumen. --allowed-hosts: los nombres con
+    # los que se le puede llamar; los demás, MLflow los rechaza.
+    command:
+      - mlflow
+      - server
+      - --host=0.0.0.0
+      - --port=5010
+      - --backend-store-uri=postgresql+psycopg://mlflow:mlflow@mlflow-db:5432/mlflow
+      - --artifacts-destination=/mlartifacts
+      - --allowed-hosts=localhost:5010,127.0.0.1:5010,mlflow:5010
+    volumes:
+      - mlartifacts:/mlartifacts
+    # 5010 y no 5000, el puerto habitual de MLflow: en macOS, 5000 lo ocupa AirPlay.
+    ports:
+      - "127.0.0.1:5010:5010"
+    depends_on:
+      mlflow-db:
+        condition: service_healthy
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://127.0.0.1:5010/health')"
+      interval: 2s
+      timeout: 5s
+      retries: 30
+
+  notebook:
+    build:
+      context: .
+      target: notebook
+    image: local/observatorio:week-41-notebook
+    # Con un perfil, `docker compose up` no lo arranca: hace falta `--profile notebook`.
+    profiles:
+      - notebook
+    # Tu carpeta notebooks/ dentro del contenedor: lo que guardas en JupyterLab queda en
+    # tu repositorio, y sobrevive a `docker compose down`.
+    volumes:
+      - ./notebooks:/app/notebooks
+    ports:
+      - "127.0.0.1:8888:8888"
+
+volumes:
+  pgdata:
+  mlflowdata:
+  mlartifacts:

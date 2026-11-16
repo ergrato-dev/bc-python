@@ -73,7 +73,7 @@ La columna **Estado** dice la verdad sobre el repositorio: ✅ la semana está p
 | [39](week-39-agentes_y_mcp_en_python/README.md) | [Agentes y MCP en Python](week-39-agentes_y_mcp_en_python/README.md) | ✅ |
 | [40](week-40-mlops_mlflow_servir_el_modelo_con_fastapi_y_drift/README.md) | [MLOps: MLflow, servir el modelo con FastAPI y drift](week-40-mlops_mlflow_servir_el_modelo_con_fastapi_y_drift/README.md) | ✅ |
 | [41](week-41-ia_responsable_y_segura_prompt_injection_datos_personales_y_sesgos/README.md) | [IA responsable y segura: prompt injection, datos personales y sesgos](week-41-ia_responsable_y_segura_prompt_injection_datos_personales_y_sesgos/README.md) | ✅ |
-| 42 | Capstone | ⬜ |
+| [42](week-42-capstone_contrato_comprobar_y_version_1_0_0/README.md) | [Capstone: contrato, comprobar y versión 1.0.0](week-42-capstone_contrato_comprobar_y_version_1_0_0/README.md) | ✅ |
 
 ---
 

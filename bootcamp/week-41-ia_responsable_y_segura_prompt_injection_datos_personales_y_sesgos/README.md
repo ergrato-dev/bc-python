@@ -172,4 +172,4 @@ En los ejercicios, cada paso descomentado da la salida que muestra su README.
 
 | Anterior | Actual | Siguiente |
 | -------- | ------ | --------- |
-| [Semana 40](../week-40-mlops_mlflow_servir_el_modelo_con_fastapi_y_drift/README.md) | **Semana 41** | Semana 42 (próximamente) |
+| [Semana 40](../week-40-mlops_mlflow_servir_el_modelo_con_fastapi_y_drift/README.md) | **Semana 41** | [Semana 42](../week-42-capstone_contrato_comprobar_y_version_1_0_0/README.md) |

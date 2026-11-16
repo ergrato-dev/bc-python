@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" role="img" aria-labelledby="t d">
+  <title id="t">Qué versión pide un cambio</title>
+  <desc id="d">Desde la versión 1.0.0, cada cambio de la superficie pública se clasifica con dos preguntas: si quita algo o vuelve obligatorio algo que no lo era, rompe los scripts de quien la usa y pide la versión mayor, 2.0.0; si solo añade comandos u opciones, pide la menor, 1.1.0; si no cambia la superficie y solo arregla fallos, basta el parche, 1.0.1.</desc>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#94a3b8"/></marker></defs>
+  <rect width="900" height="420" rx="12" fill="#0f172a"/>
+  <g font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="14" fill="#e2e8f0">
+    <text x="450" y="34" text-anchor="middle" font-size="18" font-weight="bold">Qué versión pide un cambio, desde la 1.0.0</text>
+    <rect x="30" y="170" width="150" height="80" rx="8" fill="#1e293b" stroke="#93c5fd"/>
+    <text x="105" y="203" text-anchor="middle" font-weight="bold" fill="#93c5fd">Un cambio</text>
+    <text x="105" y="225" text-anchor="middle" font-size="12" fill="#94a3b8">en tu CLI o tu API</text>
+    <path d="M180 210 H210 V125 H235" fill="none" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+    <rect x="240" y="80" width="260" height="90" rx="8" fill="#1e293b" stroke="#cbd5e1"/>
+    <text x="370" y="112" text-anchor="middle" font-weight="bold">¿Quita algo, o vuelve</text>
+    <text x="370" y="132" text-anchor="middle" font-weight="bold">obligatorio algo opcional?</text>
+    <text x="370" y="155" text-anchor="middle" font-size="12" fill="#94a3b8">un comando, una opción, -o, un argumento</text>
+    <path d="M500 125 H595" fill="none" stroke="#fca5a5" stroke-width="2" marker-end="url(#a)"/>
+    <text x="548" y="115" text-anchor="middle" font-size="13" fill="#fca5a5">sí</text>
+    <path d="M370 170 V245" fill="none" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+    <text x="385" y="215" font-size="13" fill="#94a3b8">no</text>
+    <rect x="240" y="250" width="260" height="70" rx="8" fill="#1e293b" stroke="#cbd5e1"/>
+    <text x="370" y="280" text-anchor="middle" font-weight="bold">¿Añade algo?</text>
+    <text x="370" y="302" text-anchor="middle" font-size="12" fill="#94a3b8">un comando, una opción con valor por defecto</text>
+    <path d="M500 285 H595" fill="none" stroke="#fcd34d" stroke-width="2" marker-end="url(#a)"/>
+    <text x="548" y="275" text-anchor="middle" font-size="13" fill="#fcd34d">sí</text>
+    <path d="M370 320 V360 H595" fill="none" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+    <text x="385" y="345" font-size="13" fill="#94a3b8">no: solo arregla</text>
+    <rect x="600" y="90" width="270" height="70" rx="8" fill="#1e293b" stroke="#fca5a5"/>
+    <text x="735" y="120" text-anchor="middle" font-weight="bold" fill="#fca5a5">MAYOR · 2.0.0</text>
+    <text x="735" y="142" text-anchor="middle" font-size="12" fill="#94a3b8">rompe los scripts de quien la usa</text>
+    <rect x="600" y="250" width="270" height="70" rx="8" fill="#1e293b" stroke="#fcd34d"/>
+    <text x="735" y="280" text-anchor="middle" font-weight="bold" fill="#fcd34d">MENOR · 1.1.0</text>
+    <text x="735" y="302" text-anchor="middle" font-size="12" fill="#94a3b8">todo lo de antes sigue funcionando</text>
+    <rect x="600" y="335" width="270" height="55" rx="8" fill="#1e293b" stroke="#86efac"/>
+    <text x="735" y="360" text-anchor="middle" font-weight="bold" fill="#86efac">PARCHE · 1.0.1</text>
+    <text x="735" y="379" text-anchor="middle" font-size="12" fill="#94a3b8">la superficie no cambia</text>
+    <text x="30" y="395" font-size="12" fill="#94a3b8">El comando contrato responde las dos preguntas por ti</text>
+  </g>
+</svg>

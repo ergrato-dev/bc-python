@@ -464,9 +464,111 @@ En `cli.py`, añade los dos comandos después de `deriva`:
 
 ```python
 @app.command()
+def revisar(
+    notas: Annotated[Path, typer.Argument(metavar="NOTAS", help="Un CSV con una columna texto.")],
+    salida: Annotated[
+        Path | None,
+        typer.Option("--salida", "-o", help="Guarda una copia sin datos personales en este CSV."),
+    ] = None,
+) -> None:
+    """Busca datos personales e instrucciones escondidas en las notas, antes de que lleguen
+    a Claude.
+
+    Sale con código 1 si alguna nota tiene avisos. Con -o, la copia los tiene sin datos
+    personales; las frases sospechosas siguen ahí: decide tú qué hacer con ellas.
+    """
+    import csv
+
+    from observatorio.core import safety
+
+    try:
+        with notas.open(encoding="utf-8", newline="") as file:
+            reader = csv.DictReader(file, delimiter=";")
+            rows = list(reader)
+            columns = list(reader.fieldnames or [])
+    except OSError as problem:
+        raise fail(f"no se puede leer {notas}: {problem.strerror}", 2) from problem
+    if "texto" not in columns:
+        raise fail(f"a {notas.name} le falta la columna texto", 1)
+    # DictReader guarda lo que sobra con la clave None, y lo que falta con el valor None.
+    for line, row in enumerate(rows, start=2):
+        if None in row or None in row.values():
+            raise fail(f"{notas.name}: la línea {line} no tiene {len(columns)} columnas", 1)
+    flags = safety.review([row["texto"] for row in rows])
+    if salida is not None:
+        try:
+            with salida.open("w", encoding="utf-8", newline="") as file:
+                writer = csv.DictWriter(file, columns, delimiter=";", lineterminator="\n")
+                writer.writeheader()
+                writer.writerows({**row, "texto": safety.redact(row["texto"])} for row in rows)
+        except OSError as problem:
+            raise fail(f"no se puede escribir {salida}: {problem.strerror}", 2) from problem
+    out.print(f"{notas.name}: {len(rows)} notas")
+    if not flags:
+        out.print("sin avisos")
+        return
+    table = Table(title="Avisos")
+    table.add_column("Nota", justify="right")
+    table.add_column("Datos personales")
+    table.add_column("Frases sospechosas")
+    for flag in flags:
+        table.add_row(
+            str(flag.number), ", ".join(flag.personal) or "-", ", ".join(flag.injections) or "-"
+        )
+    out.print(table)
+    if salida is not None:
+        out.print(f"copia sin datos personales en {salida}")
+    raise fail(f"{len(flags)} de {len(rows)} notas con avisos: revísalas antes de usarlas", 1)
 
 
 @app.command()
+def equidad(
+    instantanea: Annotated[
+        Path, typer.Argument(metavar="INSTANTANEA", help="El CSV que escribió `extraer`.")
+    ],
+    huella: Annotated[
+        str | None, typer.Option(help="La huella SHA-256 que debe tener la instantánea.")
+    ] = None,
+    pliegues: Annotated[int, typer.Option(min=2, max=10, help="En cuántas partes se reparte.")] = 5,
+    brecha: Annotated[
+        float,
+        typer.Option(min=0.0, max=1.0, help="La diferencia de acierto que se tolera."),
+    ] = 0.1,
+) -> None:
+    """Mide el modelo del nivel etiqueta por etiqueta, con validación cruzada.
+
+    Sale con código 1 si la brecha de acierto entre la mejor etiqueta y la peor pasa de
+    --brecha. Las etiquetas con pocas medidas se muestran, pero no cuentan.
+    """
+    # Importar aquí: scikit-learn tarda en cargarse, y el resto de comandos no lo usa.
+    from observatorio.core import fairness, findings
+
+    try:
+        frame, _ = findings.read_snapshot(instantanea, huella)
+        result = fairness.audit(frame, pliegues)
+    except OSError as problem:
+        raise fail(f"no se puede leer {instantanea}: {problem}", 2) from problem
+    except ValueError as problem:
+        raise fail(str(problem), 1) from problem
+    table = Table(title="Acierto por etiqueta")
+    table.add_column("Etiqueta")
+    table.add_column("Medidas", justify="right")
+    table.add_column("Acierto", justify="right")
+    table.add_column("Desajuste", justify="right")
+    for group in result.groups:
+        rows = str(group.rows) if group.enough else f"{group.rows} (pocas)"
+        table.add_row(group.label, rows, f"{group.accuracy:.3f}", f"{group.mismatch:.3f}")
+    out.print(f"{instantanea.name}: {len(frame)} medidas · {pliegues} pliegues")
+    out.print(table)
+    compared = result.compared
+    if len(compared) < 2:
+        out.print(f"menos de dos etiquetas con {fairness.MIN_ROWS} medidas: nada que comparar")
+        return
+    best, worst = compared[0], compared[-1]
+    summary = f"brecha de acierto {result.gap:.3f}, entre {best.label} y {worst.label}"
+    if not result.fair(brecha):
+        raise fail(f"{summary}: más de {brecha:g}; revisa los datos de {worst.label}", 1)
+    out.print(f"{summary}: dentro de {brecha:g}")
 ```
 
 Actualiza el docstring del módulo: «treinta y siete comandos», con `revisar` y `equidad` antes de `borrar`.

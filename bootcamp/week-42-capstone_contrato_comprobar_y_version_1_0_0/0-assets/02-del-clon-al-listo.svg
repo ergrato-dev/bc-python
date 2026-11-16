@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" role="img" aria-labelledby="t d">
+  <title id="t">Del clon al listo</title>
+  <desc id="d">Los pasos que da alguien que clona tu repositorio: uv sync instala las versiones del lock, docker compose levanta PostgreSQL y MLflow, alembic upgrade crea las tablas, entrenar pone un modelo en producción, y comprobar dice si todo está listo antes de usar el resto de comandos; si algo sale mal, dice cuál.</desc>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#94a3b8"/></marker></defs>
+  <rect width="900" height="380" rx="12" fill="#0f172a"/>
+  <g font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="14" fill="#e2e8f0">
+    <text x="450" y="34" text-anchor="middle" font-size="18" font-weight="bold">Del clon al listo, y quién dice si lo está</text>
+    <g font-size="13">
+      <rect x="20" y="80" width="150" height="80" rx="8" fill="#1e293b" stroke="#93c5fd"/>
+      <text x="95" y="112" text-anchor="middle" font-weight="bold" fill="#93c5fd">git clone</text>
+      <text x="95" y="135" text-anchor="middle" font-size="12" fill="#94a3b8">el repositorio</text>
+      <rect x="195" y="80" width="150" height="80" rx="8" fill="#1e293b" stroke="#93c5fd"/>
+      <text x="270" y="112" text-anchor="middle" font-weight="bold" fill="#93c5fd">uv sync</text>
+      <text x="270" y="135" text-anchor="middle" font-size="12" fill="#94a3b8">versiones del lock</text>
+      <rect x="370" y="80" width="150" height="80" rx="8" fill="#1e293b" stroke="#93c5fd"/>
+      <text x="445" y="112" text-anchor="middle" font-weight="bold" fill="#93c5fd">docker compose</text>
+      <text x="445" y="135" text-anchor="middle" font-size="12" fill="#94a3b8">PostgreSQL, MLflow</text>
+      <rect x="545" y="80" width="150" height="80" rx="8" fill="#1e293b" stroke="#93c5fd"/>
+      <text x="620" y="112" text-anchor="middle" font-weight="bold" fill="#93c5fd">alembic upgrade</text>
+      <text x="620" y="135" text-anchor="middle" font-size="12" fill="#94a3b8">las tablas</text>
+      <rect x="720" y="80" width="160" height="80" rx="8" fill="#1e293b" stroke="#93c5fd"/>
+      <text x="800" y="112" text-anchor="middle" font-weight="bold" fill="#93c5fd">entrenar</text>
+      <text x="800" y="135" text-anchor="middle" font-size="12" fill="#94a3b8">un modelo en producción</text>
+      <path d="M170 120 H190" fill="none" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+      <path d="M345 120 H365" fill="none" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+      <path d="M520 120 H540" fill="none" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+      <path d="M695 120 H715" fill="none" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+    </g>
+    <path d="M450 160 V205" fill="none" stroke="#94a3b8" stroke-width="2" marker-end="url(#a)"/>
+    <rect x="250" y="210" width="400" height="70" rx="8" fill="#1e293b" stroke="#fcd34d"/>
+    <text x="450" y="240" text-anchor="middle" font-weight="bold" fill="#fcd34d">observatorio comprobar</text>
+    <text x="450" y="262" text-anchor="middle" font-size="12" fill="#94a3b8">configuración · PostgreSQL · MLflow · Claude · contrato</text>
+    <path d="M250 245 H175" fill="none" stroke="#fca5a5" stroke-width="2" marker-end="url(#a)"/>
+    <rect x="20" y="210" width="150" height="70" rx="8" fill="#1e293b" stroke="#fca5a5"/>
+    <text x="95" y="240" text-anchor="middle" font-weight="bold" fill="#fca5a5">mal · código 1</text>
+    <text x="95" y="262" text-anchor="middle" font-size="12" fill="#94a3b8">dice qué y cómo</text>
+    <path d="M650 245 H725" fill="none" stroke="#86efac" stroke-width="2" marker-end="url(#a)"/>
+    <rect x="730" y="210" width="150" height="70" rx="8" fill="#1e293b" stroke="#86efac"/>
+    <text x="805" y="240" text-anchor="middle" font-weight="bold" fill="#86efac">listo · código 0</text>
+    <text x="805" y="262" text-anchor="middle" font-size="12" fill="#94a3b8">los avisos no paran</text>
+    <text x="450" y="330" text-anchor="middle" font-size="13" fill="#94a3b8">Los tests prueban tu código; comprobar prueba la máquina en la que va a funcionar.</text>
+  </g>
+</svg>

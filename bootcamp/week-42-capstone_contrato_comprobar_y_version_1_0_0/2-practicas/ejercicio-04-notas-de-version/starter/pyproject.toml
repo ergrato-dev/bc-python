@@ -1,0 +1,10 @@
+[project]
+name = "notas-de-version"
+version = "0.1.0"
+description = "Ejercicio 04 de la semana 42: de los commits al CHANGELOG"
+requires-python = ">=3.14,<3.15"
+dependencies = []
+
+[tool.uv]
+# Es un ejercicio, no un paquete instalable: uv solo crea el entorno.
+package = false

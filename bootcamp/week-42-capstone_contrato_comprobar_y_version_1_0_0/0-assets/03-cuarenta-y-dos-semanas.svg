@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" role="img" aria-labelledby="t d">
+  <title id="t">Cuarenta y dos semanas</title>
+  <desc id="d">Lo que cada fase añadió a tu Observatorio: la fase 1 (semanas 1 a 8), leer medidas de archivos y empaquetarlo con uv; la fase 2 (9 a 15), clases, tipos, tests y la CLI; la fase 3 (16 a 22), HTTP, PostgreSQL, la API, la CI y la imagen Docker; la fase 4 (23 a 30), NumPy, pandas, gráficos, estadística y el informe; la fase 5 (31 a 42), modelos, redes, lenguaje, Claude, RAG, agentes, MLOps, seguridad y la versión 1.0.0.</desc>
+  <rect width="900" height="430" rx="12" fill="#0f172a"/>
+  <g font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="13" fill="#e2e8f0">
+    <text x="450" y="34" text-anchor="middle" font-size="18" font-weight="bold">Cuarenta y dos semanas, un solo Observatorio</text>
+    <path d="M30 380 H870" fill="none" stroke="#475569" stroke-width="2"/>
+    <rect x="30" y="300" width="160" height="80" fill="#1e293b" stroke="#93c5fd"/>
+    <text x="110" y="325" text-anchor="middle" font-weight="bold" fill="#93c5fd">Fase 1 · S01-08</text>
+    <text x="110" y="347" text-anchor="middle" fill="#94a3b8">archivos, funciones</text>
+    <text x="110" y="366" text-anchor="middle" fill="#94a3b8">un paquete con uv</text>
+    <rect x="200" y="250" width="160" height="130" fill="#1e293b" stroke="#86efac"/>
+    <text x="280" y="275" text-anchor="middle" font-weight="bold" fill="#86efac">Fase 2 · S09-15</text>
+    <text x="280" y="300" text-anchor="middle" fill="#94a3b8">clases y protocolos</text>
+    <text x="280" y="320" text-anchor="middle" fill="#94a3b8">tipos con mypy</text>
+    <text x="280" y="340" text-anchor="middle" fill="#94a3b8">tests y cobertura</text>
+    <text x="280" y="360" text-anchor="middle" fill="#94a3b8">la CLI</text>
+    <rect x="370" y="200" width="160" height="180" fill="#1e293b" stroke="#fcd34d"/>
+    <text x="450" y="225" text-anchor="middle" font-weight="bold" fill="#fcd34d">Fase 3 · S16-22</text>
+    <text x="450" y="250" text-anchor="middle" fill="#94a3b8">concurrencia</text>
+    <text x="450" y="270" text-anchor="middle" fill="#94a3b8">HTTP y secretos</text>
+    <text x="450" y="290" text-anchor="middle" fill="#94a3b8">PostgreSQL y Alembic</text>
+    <text x="450" y="310" text-anchor="middle" fill="#94a3b8">la API</text>
+    <text x="450" y="330" text-anchor="middle" fill="#94a3b8">CI e imagen Docker</text>
+    <text x="450" y="350" text-anchor="middle" fill="#94a3b8">rendimiento</text>
+    <rect x="540" y="150" width="160" height="230" fill="#1e293b" stroke="#c4b5fd"/>
+    <text x="620" y="175" text-anchor="middle" font-weight="bold" fill="#c4b5fd">Fase 4 · S23-30</text>
+    <text x="620" y="200" text-anchor="middle" fill="#94a3b8">NumPy y pandas</text>
+    <text x="620" y="220" text-anchor="middle" fill="#94a3b8">Polars y DuckDB</text>
+    <text x="620" y="240" text-anchor="middle" fill="#94a3b8">gráficos</text>
+    <text x="620" y="260" text-anchor="middle" fill="#94a3b8">estadística</text>
+    <text x="620" y="280" text-anchor="middle" fill="#94a3b8">ETL y notebooks</text>
+    <text x="620" y="300" text-anchor="middle" fill="#94a3b8">el informe</text>
+    <rect x="710" y="70" width="160" height="310" fill="#1e293b" stroke="#fca5a5"/>
+    <text x="790" y="95" text-anchor="middle" font-weight="bold" fill="#fca5a5">Fase 5 · S31-42</text>
+    <text x="790" y="120" text-anchor="middle" fill="#94a3b8">scikit-learn</text>
+    <text x="790" y="140" text-anchor="middle" fill="#94a3b8">validación y tuning</text>
+    <text x="790" y="160" text-anchor="middle" fill="#94a3b8">árboles y grupos</text>
+    <text x="790" y="180" text-anchor="middle" fill="#94a3b8">PyTorch</text>
+    <text x="790" y="200" text-anchor="middle" fill="#94a3b8">lenguaje</text>
+    <text x="790" y="220" text-anchor="middle" fill="#94a3b8">Claude por API</text>
+    <text x="790" y="240" text-anchor="middle" fill="#94a3b8">RAG con pgvector</text>
+    <text x="790" y="260" text-anchor="middle" fill="#94a3b8">agentes y MCP</text>
+    <text x="790" y="280" text-anchor="middle" fill="#94a3b8">MLflow y deriva</text>
+    <text x="790" y="300" text-anchor="middle" fill="#94a3b8">seguridad y equidad</text>
+    <text x="790" y="330" text-anchor="middle" font-weight="bold" fill="#fca5a5">1.0.0</text>
+    <text x="790" y="350" text-anchor="middle" fill="#94a3b8">contrato y comprobar</text>
+    <text x="30" y="408" fill="#94a3b8">Cada columna se apoya en las anteriores: nada se tiró, todo se usa en la 1.0.0.</text>
+  </g>
+</svg>
