@@ -2,6 +2,12 @@
 
 ⏱️ 6 h 30 min · Capa 22 del [proyecto hilo conductor](../../../docs/proyecto-hilo-conductor.md). **Único entregable de la semana.**
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 En la semana 22 decidiste con números no usar NumPy en `informe`: importarlo costaba más de lo que ahorraba. Esta semana entra en el proyecto, pero donde compensa y sin que lo paguen los demás comandos: un comando nuevo, `estadisticas`, que resume los valores de un archivo con NumPy.

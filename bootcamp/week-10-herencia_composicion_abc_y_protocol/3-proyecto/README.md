@@ -2,6 +2,12 @@
 
 ⏱️ 6 h 30 min · Capa 9 del [proyecto hilo conductor](../../../docs/proyecto-hilo-conductor.md). **Único entregable de la semana.**
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 Hoy `main` decide de dónde salen las líneas con un `if`: si hay `-f`, llama a `read_data`, que a su vez mira la extensión; si no, usa `sys.stdin` o los argumentos. Cada fuente nueva (una API en la semana 16, PostgreSQL en la 18) añadiría otra rama a ese `if`. Esta semana cada origen pasa a ser un **objeto con un método `lines()`**, y `main` solo hace `source.lines()`.

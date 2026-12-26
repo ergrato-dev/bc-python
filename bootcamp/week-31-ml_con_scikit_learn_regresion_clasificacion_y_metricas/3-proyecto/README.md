@@ -2,6 +2,12 @@
 
 > Abre la fase 5. En la semana 30 preguntaste si tus etiquetas difieren; esta semana preguntas si saber la etiqueta ayuda a **predecir**. Entrenas una regresión del valor y una clasificación del nivel con scikit-learn, las mides con medidas que no vieron y las comparas con una referencia que no sabe nada.
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 ```

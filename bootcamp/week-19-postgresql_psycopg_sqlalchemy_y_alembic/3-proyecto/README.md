@@ -2,6 +2,12 @@
 
 ⏱️ 6 h 30 min · Capa 18 del [proyecto hilo conductor](../../../docs/proyecto-hilo-conductor.md). **Único entregable de la semana.**
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 Hasta ahora, cada comando leía archivos y los olvidaba al terminar. Esta semana tu Observatorio **guarda**: cada archivo es una **carga** en PostgreSQL, con sus medidas, y PostgreSQL cuenta, agrupa y promedia sin traerlas a Python.

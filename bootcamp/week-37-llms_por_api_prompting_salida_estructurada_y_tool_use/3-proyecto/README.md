@@ -2,6 +2,12 @@
 
 > En la semana 36 entrenaste dos modelos para clasificar tus notas. Esta semana se las das a leer a Claude por la API, sin entrenar nada: el tipo, la urgencia y un resumen de cada nota, con salida estructurada, con las mismas notas de prueba que `clasificar` y con lo que cuesta. Los tests y la CI no llaman nunca a la API: usan un transporte falso, y el comando puede repetir respuestas grabadas sin red ni clave.
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 ```

@@ -2,6 +2,12 @@
 
 > En la semana 37, Claude leyó tus notas una a una. Esta semana le das las notas que necesita para responder una pregunta. Las notas se guardan en PostgreSQL con un vector cada una, gracias a pgvector. Para cada pregunta se buscan las más parecidas y se le pasan a Claude, que responde con ellas y las cita. Es RAG (*Retrieval-Augmented Generation*). Los vectores salen de TF-IDF y LSA, sin descargar nada. La búsqueda se mide con las mismas 60 notas de prueba que `clasificar` y `leer-notas`, y las respuestas de Claude se pueden repetir sin red ni clave, como en la semana 37.
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 ```

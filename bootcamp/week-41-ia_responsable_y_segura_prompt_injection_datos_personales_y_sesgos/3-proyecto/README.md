@@ -2,6 +2,12 @@
 
 > Desde la semana 37, las notas de tu Observatorio viajan a Claude tal como se escribieron, y desde la 39 un agente las lee con herramientas. Desde la 31, el modelo del nivel se mide con una sola métrica media. Esta semana cierras esos huecos: `safety.guard` tapa los datos personales y escapa cada nota antes de que entre en un prompt, `revisar` avisa de datos personales y de frases que le hablan al modelo, y `equidad` mide el modelo del nivel etiqueta por etiqueta y sale con código 1 si la brecha es grande. Sin dependencias nuevas, y sin cambiar ninguna grabación.
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 ```

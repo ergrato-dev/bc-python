@@ -2,6 +2,12 @@
 
 ⏱️ 6 h 30 min · Capa 17 del [proyecto hilo conductor](../../../docs/proyecto-hilo-conductor.md). **Único entregable de la semana.**
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 Hasta ahora, tus medidas estaban en archivos de tu máquina. Esta semana tu Observatorio las va a **buscar**: el comando `descargar` pide varios JSON de medidas por HTTP a la vez, los valida y guarda cada uno como un `.txt` que `lote`, `vigilar` e `informe` ya saben leer.

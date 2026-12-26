@@ -2,6 +2,12 @@
 
 ⏱️ 6 h 30 min · Capa 19 del [proyecto hilo conductor](../../../docs/proyecto-hilo-conductor.md). **Único entregable de la semana.**
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 Tus cargas viven en PostgreSQL, pero solo las alcanza quien tiene el Observatorio y la contraseña de la base. Esta semana las sirves por **HTTP**: cualquier programa que hable HTTP y JSON puede listar, consultar, guardar y borrar cargas, sin saber que hay PostgreSQL detrás.

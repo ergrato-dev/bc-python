@@ -2,6 +2,12 @@
 
 > En la semana 34 entrenaste una red que predecía el valor a partir de la etiqueta y la posición. Esta semana haces otra pregunta: ¿los últimos valores dicen el siguiente? Cortas tu serie en ventanas, la repartes por tiempo, entrenas una red convolucional por mini-lotes con parada temprana, guardas sus pesos y los reutilizas para una sola etiqueta: *transfer learning*.
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 ```

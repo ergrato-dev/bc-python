@@ -2,6 +2,12 @@
 
 ⏱️ 5 h 30 min · Capa 2 del [proyecto hilo conductor](../../../docs/proyecto-hilo-conductor.md). **Único entregable de la semana.**
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 Hasta ahora el Observatorio clasificaba **una** línea. Esta semana procesa un archivo entero de medidas de tu dominio: salta comentarios y líneas vacías, escribe la fila de cada medida, avisa de las líneas inválidas con su número sin detenerse, y termina con un resumen por niveles y la racha más larga en nivel alto.

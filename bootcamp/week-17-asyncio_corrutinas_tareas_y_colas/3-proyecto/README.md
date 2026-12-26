@@ -2,6 +2,12 @@
 
 ⏱️ 6 h 30 min · Capa 16 del [proyecto hilo conductor](../../../docs/proyecto-hilo-conductor.md). **Único entregable de la semana.**
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 Hasta ahora, tus archivos están completos antes de leerlos. Una estación de verdad no funciona así: manda una medida cada pocos segundos, y quieres verla **en cuanto llega**, de todas las estaciones a la vez. Esta semana añades el comando `vigilar`, que reproduce varios archivos como si sus medidas llegaran en directo, con una pausa entre una y otra. Al final, escribe la misma tabla que `lote`:

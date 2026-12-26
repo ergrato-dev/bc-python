@@ -2,6 +2,12 @@
 
 ⏱️ 6 h 30 min · Capa 23 del [proyecto hilo conductor](../../../docs/proyecto-hilo-conductor.md). **Único entregable de la semana.**
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 `informe` escribe todas las medidas; `estadisticas` las resume. Te falta poder **preguntar**: ¿qué medidas de Norte y Sur pasan de 9? ¿Cuáles son las más altas? Esta semana tu Observatorio gana un comando, `filtrar`, que convierte la serie en un `DataFrame` de pandas, elige filas por etiqueta y por valor, las ordena y las guarda en un CSV que el propio Observatorio sabe leer.

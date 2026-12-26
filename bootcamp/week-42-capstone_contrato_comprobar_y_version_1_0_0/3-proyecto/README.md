@@ -2,6 +2,12 @@
 
 > Durante 41 semanas, tu Observatorio ha estado en la 0.y.z: cada semana podías renombrar un comando o quitar una opción sin avisar a nadie. Esta semana lo conviertes en un producto que otros pueden usar en sus scripts: `contrato` guarda la superficie pública de la CLI y te dice qué versión pide cada cambio, `comprobar` le dice a quien clona tu repositorio si su máquina está lista, el `CHANGELOG.md` cuenta lo que cambia en cada versión y, con el *pull request* fusionado, publicas la `v1.0.0` en GitHub. Sin dependencias nuevas.
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 ```

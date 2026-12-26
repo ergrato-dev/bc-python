@@ -2,6 +2,12 @@
 
 ⏱️ 5 h
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 El primer archivo del proyecto que te acompaña las 42 semanas ([proyecto hilo conductor](../../../docs/proyecto-hilo-conductor.md)): un paquete `observatorio` que lee **una medida** de tu dominio desde texto, la valida y la muestra. Es la pieza más pequeña del sistema. En la semana 7 leerás miles de registros de un CSV con estas mismas funciones, y en la fase 4 los promediarás. Si hoy un dato faltante se lee como `0`, todos esos promedios saldrán mal sin dar error.

@@ -2,6 +2,12 @@
 
 > En la semana 38, tu código buscaba las notas y se las daba a Claude. Esta semana es Claude quien decide: qué buscar, qué contar y cuándo tiene bastante para responder. Las herramientas son un servidor MCP con dos funciones de solo lectura sobre las notas indexadas, `buscar_notas` y `contar_notas`. El comando `agente` hace el bucle: pide a Claude, ejecuta las herramientas que pide y le devuelve los resultados. El comando `mcp` sirve las mismas herramientas a cualquier cliente MCP, como Claude Code. Como siempre, las respuestas de Claude se pueden repetir sin red ni clave.
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 ```

@@ -2,6 +2,12 @@
 
 ⏱️ 5 h 30 min · Capa 1 del [proyecto hilo conductor](../../../docs/proyecto-hilo-conductor.md). **Único entregable de la semana.**
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 Sobre la capa 0 (leer, validar y mostrar una medida), añades las **reglas de tu dominio** y una forma de usar el Observatorio desde la terminal. Cada medida recibe un nivel según dos umbrales (`bajo`, `medio`, `alto` o `sin dato`), una línea de texto `etiqueta;valor` se convierte en una fila de columnas alineadas, y el programa `observatorio` la lee por argumento o por teclado y termina con el código de salida correcto.

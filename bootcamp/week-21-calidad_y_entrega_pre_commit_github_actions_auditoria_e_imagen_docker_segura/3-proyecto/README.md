@@ -2,6 +2,12 @@
 
 ⏱️ 6 h 30 min · Capa 20 del [proyecto hilo conductor](../../../docs/proyecto-hilo-conductor.md). **Único entregable de la semana.**
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 Tu Observatorio funciona, tiene más de 700 tests y sirve una API. Pero sus comprobaciones dependen de que te acuerdes de ejecutarlas, sus versiones fijadas envejecen sin que nadie mire, y su imagen de Docker lleva de todo: uv, pip, pytest, el código fuente, y se ejecuta con permisos de escribir en sí misma. Esta semana preparas la **entrega**: lo que pasa entre tu commit y lo que se despliega.

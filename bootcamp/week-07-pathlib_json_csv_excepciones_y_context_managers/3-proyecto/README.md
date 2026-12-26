@@ -2,6 +2,12 @@
 
 ⏱️ 6 h 30 min · Capa 6 del [proyecto hilo conductor](../../../docs/proyecto-hilo-conductor.md). **Único entregable de la semana.**
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 Hasta ahora el Observatorio recibía sus medidas por argumentos o por la entrada estándar, y todo lo que calculaba se perdía al cerrar la terminal. Esta semana abre él mismo sus archivos de texto y CSV, y guarda un resumen en JSON que otro programa (o tú, mañana) puede leer. Cualquier fallo de archivo, como uno que no existe, uno que no es UTF-8 o una cabecera inesperada, sale como **una sola excepción propia**, `DataFileError`, con un mensaje en español. `main` la captura en un solo sitio.

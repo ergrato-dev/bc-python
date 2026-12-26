@@ -2,6 +2,12 @@
 
 > En la semana 32 ajustaste un modelo lineal y lo validaste pliegue a pliegue. Esta semana lo pones a competir con un árbol, un bosque y un *gradient boosting*, con los mismos pliegues y la misma preparación. Y das el primer paso sin respuesta que acertar: agrupas tus etiquetas por cómo se parecen, con KMeans, y mides si esos grupos existen.
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 ```

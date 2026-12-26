@@ -2,6 +2,12 @@
 
 ⏱️ 6 h 30 min · Capa 15 del [proyecto hilo conductor](../../../docs/proyecto-hilo-conductor.md). **Único entregable de la semana.**
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 Hasta ahora, `informe` lee **un** archivo. Tus datos llegan en muchos: un archivo por estación, por día o por sensor. Esta semana añades el comando `lote`, que resume varios archivos **a la vez**, con hilos o con procesos, y escribe una fila por archivo:

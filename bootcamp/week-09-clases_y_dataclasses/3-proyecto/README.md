@@ -2,6 +2,12 @@
 
 ⏱️ 6 h 30 min · Capa 8 del [proyecto hilo conductor](../../../docs/proyecto-hilo-conductor.md). **Único entregable de la semana.**
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 Desde la semana 5, una medida es una tupla, `("Norte", 12.5)`, y la unidad y los umbrales viajan sueltos de función en función. Esta semana el Observatorio gana un **modelo**: tres *dataclasses* en un módulo nuevo, `core/model.py`.

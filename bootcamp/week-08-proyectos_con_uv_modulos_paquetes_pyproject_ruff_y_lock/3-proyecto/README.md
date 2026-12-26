@@ -2,6 +2,12 @@
 
 ⏱️ 6 h 30 min · Capa 7 del [proyecto hilo conductor](../../../docs/proyecto-hilo-conductor.md). **Único entregable de la semana.**
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 Esta semana el Observatorio no aprende a calcular nada nuevo: se ordena por dentro. Siete módulos sueltos junto a `__main__.py` funcionaban con siete; con los que llegan en la fase 2 (modelos, CLI, base de datos) serían un cajón desordenado. Al terminar, tu proyecto queda así:

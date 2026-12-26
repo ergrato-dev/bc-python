@@ -2,6 +2,12 @@
 
 > Desde la semana 32, `ajustar` valida el modelo del nivel y te dice si gana a la referencia, y ahí termina. Esta semana el modelo sigue vivo después: `entrenar` lo registra en MLflow con la huella de los datos, sus parámetros, su métrica y un perfil de los datos, y solo lo pasa a producción si cumple una regla escrita. Tu API lo sirve en `POST /predict`. Y `deriva` compara medidas nuevas con el perfil, y sale con código 1 cuando ya no se parecen. MLflow corre como un servicio más de tu `compose.yaml`; los tests no lo necesitan.
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 ```

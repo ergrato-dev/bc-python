@@ -2,6 +2,12 @@
 
 ⏱️ 6 h · Capa 3 del [proyecto hilo conductor](../../../docs/proyecto-hilo-conductor.md). **Único entregable de la semana.**
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 En la semana 3, `main` hacía de todo: recorría las líneas, decidía y escribía. Esta semana separas la **lógica**, en funciones puras que devuelven, de la **entrada/salida**, que se queda en `main`. Además, el informe gana una línea nueva, el porcentaje de medidas en nivel alto, y revisas los tipos de todo el paquete con `mypy`.

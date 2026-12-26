@@ -2,6 +2,12 @@
 
 ⏱️ 6 h 30 min · Capa 13 del [proyecto hilo conductor](../../../docs/proyecto-hilo-conductor.md). **Único entregable de la semana.**
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 Tu Observatorio tiene más de 300 tests, y todos pasan. Todos prueban los casos que se te ocurrieron a ti. Esta semana cambias de pregunta: no "¿funciona con mis ejemplos?", sino "¿qué dato lo rompe?". Los tests nuevos del bootcamp usan las herramientas de la semana y destapan **tres bugs reales** de las capas anteriores:

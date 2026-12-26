@@ -2,6 +2,12 @@
 
 > Hasta ahora tu Observatorio solo leía números. Esta semana lee lo que escriben las personas: las notas de texto libre de tu dominio. Entrenas un tokenizador BPE con tus notas, construyes un Transformer pequeño con PyTorch y lo comparas, en las mismas notas de prueba, con TF-IDF y con la referencia. Sin descargar ningún modelo: los tests y la CI no dependen de Hugging Face.
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 ```

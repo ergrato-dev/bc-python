@@ -2,6 +2,12 @@
 
 ⏱️ 6 h 30 min · Capa 10 del [proyecto hilo conductor](../../../docs/proyecto-hilo-conductor.md). **Único entregable de la semana.**
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 Tu `Series` guarda las medidas, pero no se comporta como una colección: `len(serie)` lanza `TypeError`, no entra en un `for` y para ver la primera medida hay que escribir `serie.measurements[0]`. Y todo el Observatorio trabaja con listas completas: para analizar un archivo, primero lo carga entero en memoria. Esta semana `Measurement` y `Series` hablan el idioma de Python (**dunders**), y un módulo nuevo procesa las medidas **de una en una** con generadores.

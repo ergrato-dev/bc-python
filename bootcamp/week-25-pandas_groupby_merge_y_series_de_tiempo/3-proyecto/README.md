@@ -2,6 +2,12 @@
 
 ⏱️ 6 h 30 min · Capa 24 del [proyecto hilo conductor](../../../docs/proyecto-hilo-conductor.md). **Único entregable de la semana.**
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 `filtrar` elige medidas, pero no las resume. Te faltan tres preguntas: ¿cuántas medidas tiene cada etiqueta y cuánto vale su media? ¿Qué cambió entre el archivo de ayer y el de hoy? ¿Cómo evoluciona cada etiqueta a lo largo del día? Esta semana tu Observatorio gana dos comandos con pandas: `resumir`, con `groupby` y `merge`, y `evolucion`, con `pivot` y `resample`.

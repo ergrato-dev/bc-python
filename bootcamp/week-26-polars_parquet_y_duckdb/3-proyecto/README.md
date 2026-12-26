@@ -2,6 +2,12 @@
 
 ⏱️ 6 h 30 min · Capa 25 del [proyecto hilo conductor](../../../docs/proyecto-hilo-conductor.md). **Único entregable de la semana.**
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 Cada comando de tu Observatorio vuelve a leer el texto de tus archivos, y con 100 000 medidas eso es más de un segundo. Tampoco puedes hacerle una pregunta que no esté ya escrita como comando. Esta semana guardas las medidas en **Parquet** con Polars, una vez, y les preguntas lo que quieras con **SQL** gracias a DuckDB:

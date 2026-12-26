@@ -2,6 +2,12 @@
 
 ⏱️ 6 h 30 min · Capa 21 del [proyecto hilo conductor](../../../docs/proyecto-hilo-conductor.md). **Único entregable de la semana.**
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 Tu Observatorio pasa la CI, se entrega en una imagen segura y tiene más de 800 tests. Pero nunca lo has probado con un archivo grande. Con 100 000 medidas:

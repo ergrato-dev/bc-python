@@ -2,6 +2,12 @@
 
 > En la semana 33 pusiste a competir cinco modelos de scikit-learn. Esta semana entrenas tu primera red neuronal, y el bucle de entrenamiento lo escribes tú: predecir, medir la pérdida, `backward()`, `step()`. Instalas PyTorch solo para CPU, pasas tu instantánea a tensores sin fugas, y la red se mide en prueba frente a la misma referencia de siempre.
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 ```

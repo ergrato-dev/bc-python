@@ -2,6 +2,12 @@
 
 ⏱️ 6 h 30 min · Capa 26 del [proyecto hilo conductor](../../../docs/proyecto-hilo-conductor.md). **Único entregable de la semana.**
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 `evolucion` escribe la media de cada etiqueta en cada periodo: una tabla que hay que leer número a número. Esta semana tu Observatorio la **dibuja**, con matplotlib, en un PNG, un SVG o un PDF:

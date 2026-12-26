@@ -2,6 +2,12 @@
 
 ⏱️ 6 h 30 min · Capa 28 del [proyecto hilo conductor](../../../docs/proyecto-hilo-conductor.md). **Único entregable de la semana.**
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 Tus medidas viven en PostgreSQL desde la semana 19, y desde entonces las has resumido con comandos. Esta semana las **exploras**: un ETL las saca de la base a una instantánea con su huella, y un notebook reproducible las analiza y escribe lo que encuentra.

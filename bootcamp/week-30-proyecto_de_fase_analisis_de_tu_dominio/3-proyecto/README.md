@@ -2,6 +2,12 @@
 
 > Cierre de la fase 4. Tus datos ya recorren el Observatorio de la fuente a una instantánea con huella, y los has explorado en un notebook. Esta semana **confirmas**: haces una pregunta antes de mirar la respuesta, comparas cada par de etiquetas corrigiendo por comparaciones múltiples, y publicas un informe que sale de un comando y que la CI vigila.
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 ```

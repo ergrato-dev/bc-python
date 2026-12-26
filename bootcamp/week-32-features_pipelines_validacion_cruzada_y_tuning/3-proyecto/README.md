@@ -2,6 +2,12 @@
 
 > En la semana 31 entrenaste un modelo con un reparto y lo comparaste con una referencia. Esta semana preparas las entradas dentro de un **pipeline**, eliges la regularización con **validación cruzada**, y mides el resultado en cinco pliegues, cada uno frente a la referencia, sin que la búsqueda vea con qué se mide.
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Qué construyes
 
 ```
